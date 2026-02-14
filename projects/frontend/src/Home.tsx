@@ -1,131 +1,199 @@
-// src/components/Home.tsx
 import { useWallet } from '@txnlab/use-wallet-react'
 import React, { useState } from 'react'
+import { motion, AnimatePresence } from 'framer-motion'
 import ConnectWallet from './components/ConnectWallet'
-import AppCalls from './components/AppCalls'
-import SendAlgo from './components/SendAlgo'
-import MintNFT from './components/MintNFT'
-import CreateASA from './components/CreateASA'
-import AssetOptIn from './components/AssetOptIn'
-import Bank from './components/Bank'
+import DashboardSelector from './components/DashboardSelector'
+import HostDashboard from './components/HostDashboard'
+import UserDashboard from './components/UserDashboard'
+import TransactionLedger from './components/TransactionLedger'
 
 interface HomeProps {}
 
+type DashboardType = 'none' | 'user' | 'host'
+
 const Home: React.FC<HomeProps> = () => {
   const [openWalletModal, setOpenWalletModal] = useState<boolean>(false)
-  const [appCallsDemoModal, setAppCallsDemoModal] = useState<boolean>(false)
-  const [sendAlgoModal, setSendAlgoModal] = useState<boolean>(false)
-  const [mintNftModal, setMintNftModal] = useState<boolean>(false)
-  const [createAsaModal, setCreateAsaModal] = useState<boolean>(false)
-  const [assetOptInModal, setAssetOptInModal] = useState<boolean>(false)
-  const [bankModal, setBankModal] = useState<boolean>(false)
+  const [selectedDashboard, setSelectedDashboard] = useState<DashboardType>('none')
+  const [showLedger, setShowLedger] = useState<boolean>(false)
   const { activeAddress } = useWallet()
 
   const toggleWalletModal = () => {
     setOpenWalletModal(!openWalletModal)
   }
 
-  const toggleAppCallsModal = () => {
-    setAppCallsDemoModal(!appCallsDemoModal)
+  const handleSelectDashboard = (dashboard: 'user' | 'host') => {
+    setSelectedDashboard(dashboard)
   }
 
-  return (
-    <div className="min-h-screen bg-gradient-to-tr from-teal-400 via-cyan-300 to-sky-400 relative">
-      {/* Top-right wallet connect button */}
-      <div className="absolute top-4 right-4 z-10">
-        <button
-          data-test-id="connect-wallet"
-          className="btn btn-accent px-5 py-2 text-sm font-medium rounded-full shadow-md"
-          onClick={toggleWalletModal}
-        >
-          {activeAddress ? 'Wallet Connected' : 'Connect Wallet'}
-        </button>
-      </div>
+  const handleBackToDashboardSelector = () => {
+    setSelectedDashboard('none')
+  }
 
-      {/* Centered content with background blur for readability */}
-      <div className="flex items-center justify-center min-h-screen px-4">
-        <div className="backdrop-blur-md bg-white/70 rounded-2xl p-8 shadow-xl max-w-5xl w-full">
-          <h1 className="text-4xl font-extrabold text-teal-700 mb-6 text-center">Algorand Workshop Template</h1>
-          <p className="text-gray-700 mb-8 text-center">Algorand operations in one-place.</p>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <div className="card bg-gradient-to-br from-sky-500 to-cyan-500 text-white shadow-xl">
-              <div className="card-body">
-                <h2 className="card-title">Send Algo</h2>
-                <p>Send a payment transaction to any address.</p>
-                <div className="card-actions justify-end">
-                  <button className="btn btn-outline" disabled={!activeAddress} onClick={() => setSendAlgoModal(true)}>Open</button>
-                </div>
-              </div>
-            </div>
-
-            <div className="card bg-gradient-to-br from-fuchsia-500 to-pink-500 text-white shadow-xl">
-              <div className="card-body">
-                <h2 className="card-title">Mint NFT (ARC-3)</h2>
-                <p>Upload to IPFS via Pinata and mint a single NFT.</p>
-                <div className="card-actions justify-end">
-                  <button className="btn btn-outline" disabled={!activeAddress} onClick={() => setMintNftModal(true)}>Open</button>
-                </div>
-              </div>
-            </div>
-
-            <div className="card bg-gradient-to-br from-emerald-500 to-teal-500 text-white shadow-xl">
-              <div className="card-body">
-                <h2 className="card-title">Create Token (ASA)</h2>
-                <p>Mint a fungible ASA with custom supply and decimals.</p>
-                <div className="card-actions justify-end">
-                  <button className="btn btn-outline" disabled={!activeAddress} onClick={() => setCreateAsaModal(true)}>Open</button>
-                </div>
-              </div>
-            </div>
-
-            <div className="card bg-gradient-to-br from-indigo-500 to-blue-500 text-white shadow-xl">
-              <div className="card-body">
-                <h2 className="card-title">Asset Opt-In</h2>
-                <p>Opt-in to any existing ASA to receive tokens.</p>
-                <div className="card-actions justify-end">
-                  <button className="btn btn-outline" disabled={!activeAddress} onClick={() => setAssetOptInModal(true)}>Open</button>
-                </div>
-              </div>
-            </div>
-
-            <div className="card bg-gradient-to-br from-orange-500 to-amber-500 text-white shadow-xl md:col-span-2 lg:col-span-1">
-              <div className="card-body">
-                <h2 className="card-title">Counter (App ID 747652603)</h2>
-                <p>Interact with the shared on-chain counter app.</p>
-                <div className="card-actions justify-end">
-                  <button
-                    data-test-id="appcalls-demo"
-                    className="btn btn-outline"
-                    disabled={!activeAddress}
-                    onClick={toggleAppCallsModal}
-                  >
-                    Open
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <div className="card bg-gradient-to-br from-rose-500 to-red-500 text-white shadow-xl md:col-span-2 lg:col-span-1">
-              <div className="card-body">
-                <h2 className="card-title">Bank</h2>
-                <p>Deposit and withdraw ALGOs and view statements.</p>
-                <div className="card-actions justify-end">
-                  <button className="btn btn-outline" disabled={!activeAddress} onClick={() => setBankModal(true)}>Open</button>
-                </div>
-              </div>
-            </div>
-          </div>
+  // Landing page when wallet is not connected
+  if (!activeAddress) {
+    return (
+      <div className="min-h-screen bg-gradient-to-br from-red-600 via-red-500 to-rose-500 relative overflow-hidden">
+        {/* Animated background elements */}
+        <div className="absolute inset-0 overflow-hidden">
+          <motion.div
+            animate={{
+              scale: [1, 1.2, 1],
+              rotate: [0, 90, 0],
+            }}
+            transition={{
+              duration: 20,
+              repeat: Infinity,
+              ease: 'linear',
+            }}
+            className="absolute top-0 left-0 w-96 h-96 bg-white/10 rounded-full blur-3xl"
+          />
+          <motion.div
+            animate={{
+              scale: [1.2, 1, 1.2],
+              rotate: [90, 0, 90],
+            }}
+            transition={{
+              duration: 25,
+              repeat: Infinity,
+              ease: 'linear',
+            }}
+            className="absolute bottom-0 right-0 w-96 h-96 bg-white/10 rounded-full blur-3xl"
+          />
         </div>
+
+        <div className="relative z-10 flex items-center justify-center min-h-screen p-4">
+          <motion.div
+            initial={{ opacity: 0, y: 50 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+            className="text-center max-w-4xl"
+          >
+            <motion.div
+              initial={{ scale: 0 }}
+              animate={{ scale: 1 }}
+              transition={{ delay: 0.3, type: 'spring', stiffness: 200 }}
+              className="text-8xl mb-8"
+            >
+              🎫
+            </motion.div>
+
+            <motion.h1
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.5 }}
+              className="text-7xl font-black text-white mb-6 drop-shadow-2xl"
+            >
+              Luma Tickets
+            </motion.h1>
+
+            <motion.p
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ delay: 0.7 }}
+              className="text-2xl text-white/90 mb-12 font-light"
+            >
+              Decentralized Event Ticketing on Algorand
+              <br />
+              <span className="text-lg">Transparent • Secure • On-Chain</span>
+            </motion.p>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.8 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ delay: 0.9 }}
+              className="space-y-4"
+            >
+              <motion.button
+                whileHover={{ scale: 1.1, boxShadow: '0 20px 60px rgba(0,0,0,0.3)' }}
+                whileTap={{ scale: 0.95 }}
+                onClick={toggleWalletModal}
+                className="px-12 py-5 bg-white text-red-600 rounded-full font-bold text-xl shadow-2xl hover:bg-gray-100 transition"
+              >
+                Connect Wallet to Get Started
+              </motion.button>
+
+              <div className="flex gap-8 justify-center mt-12 text-white/80">
+                <motion.div
+                  initial={{ opacity: 0, x: -20 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  transition={{ delay: 1.1 }}
+                  className="flex items-center gap-2"
+                >
+                  <span className="text-2xl">✓</span>
+                  <span>NFT-Based Tickets</span>
+                </motion.div>
+                <motion.div
+                  initial={{ opacity: 0, x: -20 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  transition={{ delay: 1.2 }}
+                  className="flex items-center gap-2"
+                >
+                  <span className="text-2xl">✓</span>
+                  <span>Instant Payments</span>
+                </motion.div>
+                <motion.div
+                  initial={{ opacity: 0, x: -20 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  transition={{ delay: 1.3 }}
+                  className="flex items-center gap-2"
+                >
+                  <span className="text-2xl">✓</span>
+                  <span>Zero Fraud</span>
+                </motion.div>
+              </div>
+            </motion.div>
+          </motion.div>
+        </div>
+
+        <ConnectWallet openModal={openWalletModal} closeModal={toggleWalletModal} />
       </div>
+    )
+  }
+
+  // Dashboard selector or specific dashboard
+  return (
+    <div className="relative">
+      {/* Floating Action Buttons */}
+      <div className="fixed top-4 right-4 z-50 flex gap-3">
+        <motion.button
+          initial={{ opacity: 0, y: -20 }}
+          animate={{ opacity: 1, y: 0 }}
+          whileHover={{ scale: 1.1 }}
+          whileTap={{ scale: 0.9 }}
+          onClick={() => setShowLedger(true)}
+          className="px-4 py-2 bg-white text-red-600 rounded-full shadow-xl font-semibold hover:bg-gray-100 transition flex items-center gap-2 border border-red-200"
+        >
+          📊 Ledger
+        </motion.button>
+        
+        <motion.button
+          initial={{ opacity: 0, y: -20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.1 }}
+          whileHover={{ scale: 1.1 }}
+          whileTap={{ scale: 0.9 }}
+          onClick={toggleWalletModal}
+          className="px-4 py-2 bg-white text-red-600 rounded-full shadow-xl font-semibold hover:bg-gray-100 transition border border-red-200"
+        >
+          {activeAddress.slice(0, 6)}...{activeAddress.slice(-4)}
+        </motion.button>
+      </div>
+
+      <AnimatePresence mode="wait">
+        {selectedDashboard === 'none' && (
+          <DashboardSelector onSelectDashboard={handleSelectDashboard} />
+        )}
+        {selectedDashboard === 'host' && (
+          <HostDashboard onBack={handleBackToDashboardSelector} />
+        )}
+        {selectedDashboard === 'user' && (
+          <UserDashboard onBack={handleBackToDashboardSelector} />
+        )}
+      </AnimatePresence>
 
       <ConnectWallet openModal={openWalletModal} closeModal={toggleWalletModal} />
-      <AppCalls openModal={appCallsDemoModal} setModalState={setAppCallsDemoModal} />
-      <SendAlgo openModal={sendAlgoModal} closeModal={() => setSendAlgoModal(false)} />
-      <MintNFT openModal={mintNftModal} closeModal={() => setMintNftModal(false)} />
-      <CreateASA openModal={createAsaModal} closeModal={() => setCreateAsaModal(false)} />
-      <AssetOptIn openModal={assetOptInModal} closeModal={() => setAssetOptInModal(false)} />
-      <Bank openModal={bankModal} closeModal={() => setBankModal(false)} />
+      
+      {showLedger && <TransactionLedger onClose={() => setShowLedger(false)} />}
     </div>
   )
 }
