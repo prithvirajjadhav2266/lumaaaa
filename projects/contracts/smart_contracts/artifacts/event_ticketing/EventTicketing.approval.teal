@@ -1,0 +1,724 @@
+#pragma version 10
+#pragma typetrack false
+
+// smart_contracts.event_ticketing.contract.EventTicketing.__algopy_entrypoint_with_init() -> uint64:
+main:
+    intcblock 0 1 1000 4
+    bytecblock "tickets_sold" "total_supply" "ticket_asset_id" 0x151f7c75 "ticket_price" "event_name" "event_date" "venue" "organizer" "organizer_type" "is_initialized"
+    txn ApplicationID
+    bnz main_after_if_else@2
+    // smart_contracts/event_ticketing/contract.py:23-24
+    // # Event details
+    // self.event_name = String("")
+    bytec 5 // "event_name"
+    pushbytes ""
+    app_global_put
+    // smart_contracts/event_ticketing/contract.py:25
+    // self.event_date = String("")
+    bytec 6 // "event_date"
+    pushbytes ""
+    app_global_put
+    // smart_contracts/event_ticketing/contract.py:26
+    // self.venue = String("")
+    bytec 7 // "venue"
+    pushbytes ""
+    app_global_put
+    // smart_contracts/event_ticketing/contract.py:27
+    // self.ticket_price = UInt64(0)
+    bytec 4 // "ticket_price"
+    intc_0 // 0
+    app_global_put
+    // smart_contracts/event_ticketing/contract.py:28
+    // self.total_supply = UInt64(0)
+    bytec_1 // "total_supply"
+    intc_0 // 0
+    app_global_put
+    // smart_contracts/event_ticketing/contract.py:29
+    // self.organizer = Account()
+    bytec 8 // "organizer"
+    global ZeroAddress
+    app_global_put
+    // smart_contracts/event_ticketing/contract.py:30
+    // self.ticket_asset_id = UInt64(0)
+    bytec_2 // "ticket_asset_id"
+    intc_0 // 0
+    app_global_put
+    // smart_contracts/event_ticketing/contract.py:31
+    // self.tickets_sold = UInt64(0)
+    bytec_0 // "tickets_sold"
+    intc_0 // 0
+    app_global_put
+    // smart_contracts/event_ticketing/contract.py:32
+    // self.organizer_type = String("")  # "organization", "college", "individual"
+    bytec 9 // "organizer_type"
+    pushbytes ""
+    app_global_put
+    // smart_contracts/event_ticketing/contract.py:33
+    // self.is_initialized = False
+    bytec 10 // "is_initialized"
+    intc_0 // 0
+    app_global_put
+
+main_after_if_else@2:
+    // smart_contracts/event_ticketing/contract.py:16
+    // class EventTicketing(ARC4Contract):
+    txn NumAppArgs
+    bz main_after_if_else@10
+    pushbytess 0x3e63ce29 0x756712f5 0xc6f1f77a 0xd1f34d56 0x5638528b // method "create_event(string,string,string,uint64,uint64,string)uint64", method "buy_ticket(pay,asset)string", method "get_event_info()(string,string,string,uint64,uint64,uint64,uint64,string)", method "get_tickets_remaining()uint64", method "opt_in_to_asset(asset)string"
+    txna ApplicationArgs 0
+    match main_create_event_route@5 main_buy_ticket_route@6 main_get_event_info_route@7 main_get_tickets_remaining_route@8 main_opt_in_to_asset_route@9
+
+main_after_if_else@10:
+    // smart_contracts/event_ticketing/contract.py:16
+    // class EventTicketing(ARC4Contract):
+    intc_0 // 0
+    return
+
+main_opt_in_to_asset_route@9:
+    // smart_contracts/event_ticketing/contract.py:169
+    // @arc4.abimethod
+    txn OnCompletion
+    !
+    assert // OnCompletion is not NoOp
+    txn ApplicationID
+    assert // can only call when not creating
+    // smart_contracts/event_ticketing/contract.py:16
+    // class EventTicketing(ARC4Contract):
+    txna ApplicationArgs 1
+    btoi
+    txnas Assets
+    // smart_contracts/event_ticketing/contract.py:169
+    // @arc4.abimethod
+    callsub opt_in_to_asset
+    bytec_3 // 0x151f7c75
+    swap
+    concat
+    log
+    intc_1 // 1
+    return
+
+main_get_tickets_remaining_route@8:
+    // smart_contracts/event_ticketing/contract.py:164
+    // @arc4.abimethod(readonly=True)
+    txn OnCompletion
+    !
+    assert // OnCompletion is not NoOp
+    txn ApplicationID
+    assert // can only call when not creating
+    callsub get_tickets_remaining
+    bytec_3 // 0x151f7c75
+    swap
+    concat
+    log
+    intc_1 // 1
+    return
+
+main_get_event_info_route@7:
+    // smart_contracts/event_ticketing/contract.py:141
+    // @arc4.abimethod(readonly=True)
+    txn OnCompletion
+    !
+    assert // OnCompletion is not NoOp
+    txn ApplicationID
+    assert // can only call when not creating
+    callsub get_event_info
+    dig 7
+    len
+    pushint 40 // 40
+    +
+    dup
+    itob
+    extract 6 2
+    pushbytes 0x0028
+    swap
+    concat
+    dig 8
+    len
+    uncover 2
+    +
+    dup
+    itob
+    extract 6 2
+    uncover 2
+    swap
+    concat
+    dig 7
+    len
+    uncover 2
+    +
+    swap
+    uncover 6
+    concat
+    uncover 5
+    concat
+    uncover 4
+    concat
+    uncover 3
+    concat
+    swap
+    itob
+    extract 6 2
+    concat
+    uncover 4
+    concat
+    uncover 3
+    concat
+    uncover 2
+    concat
+    swap
+    concat
+    bytec_3 // 0x151f7c75
+    swap
+    concat
+    log
+    intc_1 // 1
+    return
+
+main_buy_ticket_route@6:
+    // smart_contracts/event_ticketing/contract.py:94
+    // @arc4.abimethod
+    txn OnCompletion
+    !
+    assert // OnCompletion is not NoOp
+    txn ApplicationID
+    assert // can only call when not creating
+    // smart_contracts/event_ticketing/contract.py:16
+    // class EventTicketing(ARC4Contract):
+    txn GroupIndex
+    intc_1 // 1
+    -
+    dup
+    gtxns TypeEnum
+    intc_1 // pay
+    ==
+    assert // transaction type is pay
+    txna ApplicationArgs 1
+    btoi
+    txnas Assets
+    // smart_contracts/event_ticketing/contract.py:94
+    // @arc4.abimethod
+    callsub buy_ticket
+    bytec_3 // 0x151f7c75
+    swap
+    concat
+    log
+    intc_1 // 1
+    return
+
+main_create_event_route@5:
+    // smart_contracts/event_ticketing/contract.py:35
+    // @arc4.abimethod(create="require")
+    txn OnCompletion
+    !
+    assert // OnCompletion is not NoOp
+    txn ApplicationID
+    !
+    assert // can only call when creating
+    // smart_contracts/event_ticketing/contract.py:16
+    // class EventTicketing(ARC4Contract):
+    txna ApplicationArgs 1
+    txna ApplicationArgs 2
+    txna ApplicationArgs 3
+    txna ApplicationArgs 4
+    txna ApplicationArgs 5
+    txna ApplicationArgs 6
+    // smart_contracts/event_ticketing/contract.py:35
+    // @arc4.abimethod(create="require")
+    callsub create_event
+    bytec_3 // 0x151f7c75
+    swap
+    concat
+    log
+    intc_1 // 1
+    return
+
+
+// smart_contracts.event_ticketing.contract.EventTicketing.create_event(event_name: bytes, event_date: bytes, venue: bytes, ticket_price: bytes, total_supply: bytes, organizer_type: bytes) -> bytes:
+create_event:
+    // smart_contracts/event_ticketing/contract.py:35-44
+    // @arc4.abimethod(create="require")
+    // def create_event(
+    //     self,
+    //     event_name: arc4.String,
+    //     event_date: arc4.String,
+    //     venue: arc4.String,
+    //     ticket_price: arc4.UInt64,
+    //     total_supply: arc4.UInt64,
+    //     organizer_type: arc4.String,
+    // ) -> arc4.UInt64:
+    proto 6 1
+    // smart_contracts/event_ticketing/contract.py:59-61
+    // # Ensure minimum ticket price to cover transaction fees
+    // # Minimum 0.1 ALGO (100,000 microALGOs) to handle fees properly
+    // assert ticket_price.native >= 100_000, "Ticket price must be at least 0.1 ALGO"
+    frame_dig -3
+    btoi
+    dup
+    pushint 100000 // 100000
+    >=
+    assert // Ticket price must be at least 0.1 ALGO
+    // smart_contracts/event_ticketing/contract.py:62
+    // assert total_supply.native > 0, "Total supply must be greater than 0"
+    frame_dig -2
+    btoi
+    dup
+    assert // Total supply must be greater than 0
+    // smart_contracts/event_ticketing/contract.py:64-65
+    // # Store event details
+    // self.event_name = event_name.native
+    frame_dig -6
+    extract 2 0
+    bytec 5 // "event_name"
+    dig 1
+    app_global_put
+    // smart_contracts/event_ticketing/contract.py:66
+    // self.event_date = event_date.native
+    frame_dig -5
+    extract 2 0
+    bytec 6 // "event_date"
+    swap
+    app_global_put
+    // smart_contracts/event_ticketing/contract.py:67
+    // self.venue = venue.native
+    frame_dig -4
+    extract 2 0
+    bytec 7 // "venue"
+    swap
+    app_global_put
+    // smart_contracts/event_ticketing/contract.py:68
+    // self.ticket_price = ticket_price.native
+    bytec 4 // "ticket_price"
+    uncover 3
+    app_global_put
+    // smart_contracts/event_ticketing/contract.py:69
+    // self.total_supply = total_supply.native
+    bytec_1 // "total_supply"
+    uncover 2
+    app_global_put
+    // smart_contracts/event_ticketing/contract.py:70
+    // self.organizer = Txn.sender
+    bytec 8 // "organizer"
+    txn Sender
+    app_global_put
+    // smart_contracts/event_ticketing/contract.py:71
+    // self.organizer_type = organizer_type.native
+    frame_dig -1
+    extract 2 0
+    bytec 9 // "organizer_type"
+    swap
+    app_global_put
+    // smart_contracts/event_ticketing/contract.py:72
+    // self.tickets_sold = UInt64(0)
+    bytec_0 // "tickets_sold"
+    intc_0 // 0
+    app_global_put
+    // smart_contracts/event_ticketing/contract.py:73
+    // self.is_initialized = True
+    bytec 10 // "is_initialized"
+    intc_1 // 1
+    app_global_put
+    // smart_contracts/event_ticketing/contract.py:75-88
+    // # Create ASA for tickets
+    // # Each ticket is 1 unit of this ASA
+    // ticket_asset = itxn.AssetConfig(
+    //     total=self.total_supply,
+    //     decimals=0,  # Tickets are whole units
+    //     default_frozen=False,
+    //     unit_name=arc4.String("TKT").native,
+    //     asset_name=event_name.native,
+    //     manager=Global.current_application_address,
+    //     reserve=Global.current_application_address,
+    //     freeze=Global.current_application_address,
+    //     clawback=Global.current_application_address,
+    //     fee=0,
+    // ).submit()
+    itxn_begin
+    // smart_contracts/event_ticketing/contract.py:78
+    // total=self.total_supply,
+    intc_0 // 0
+    bytec_1 // "total_supply"
+    app_global_get_ex
+    assert // check self.total_supply exists
+    // smart_contracts/event_ticketing/contract.py:83
+    // manager=Global.current_application_address,
+    global CurrentApplicationAddress
+    // smart_contracts/event_ticketing/contract.py:84-86
+    // reserve=Global.current_application_address,
+    // freeze=Global.current_application_address,
+    // clawback=Global.current_application_address,
+    dupn 3
+    itxn_field ConfigAssetClawback
+    itxn_field ConfigAssetFreeze
+    itxn_field ConfigAssetReserve
+    itxn_field ConfigAssetManager
+    swap
+    itxn_field ConfigAssetName
+    // smart_contracts/event_ticketing/contract.py:81
+    // unit_name=arc4.String("TKT").native,
+    pushbytes 0x544b54
+    itxn_field ConfigAssetUnitName
+    // smart_contracts/event_ticketing/contract.py:80
+    // default_frozen=False,
+    intc_0 // 0
+    itxn_field ConfigAssetDefaultFrozen
+    // smart_contracts/event_ticketing/contract.py:79
+    // decimals=0,  # Tickets are whole units
+    intc_0 // 0
+    itxn_field ConfigAssetDecimals
+    itxn_field ConfigAssetTotal
+    // smart_contracts/event_ticketing/contract.py:75-77
+    // # Create ASA for tickets
+    // # Each ticket is 1 unit of this ASA
+    // ticket_asset = itxn.AssetConfig(
+    pushint 3 // acfg
+    itxn_field TypeEnum
+    // smart_contracts/event_ticketing/contract.py:87
+    // fee=0,
+    intc_0 // 0
+    itxn_field Fee
+    // smart_contracts/event_ticketing/contract.py:75-88
+    // # Create ASA for tickets
+    // # Each ticket is 1 unit of this ASA
+    // ticket_asset = itxn.AssetConfig(
+    //     total=self.total_supply,
+    //     decimals=0,  # Tickets are whole units
+    //     default_frozen=False,
+    //     unit_name=arc4.String("TKT").native,
+    //     asset_name=event_name.native,
+    //     manager=Global.current_application_address,
+    //     reserve=Global.current_application_address,
+    //     freeze=Global.current_application_address,
+    //     clawback=Global.current_application_address,
+    //     fee=0,
+    // ).submit()
+    itxn_submit
+    // smart_contracts/event_ticketing/contract.py:90
+    // self.ticket_asset_id = ticket_asset.created_asset.id
+    bytec_2 // "ticket_asset_id"
+    itxn CreatedAssetID
+    app_global_put
+    // smart_contracts/event_ticketing/contract.py:92
+    // return arc4.UInt64(self.ticket_asset_id)
+    intc_0 // 0
+    bytec_2 // "ticket_asset_id"
+    app_global_get_ex
+    assert // check self.ticket_asset_id exists
+    itob
+    retsub
+
+
+// smart_contracts.event_ticketing.contract.EventTicketing.buy_ticket(payment: uint64, ticket_asset: uint64) -> bytes:
+buy_ticket:
+    // smart_contracts/event_ticketing/contract.py:94-99
+    // @arc4.abimethod
+    // def buy_ticket(
+    //     self,
+    //     payment: gtxn.PaymentTransaction,
+    //     ticket_asset: Asset,
+    // ) -> arc4.String:
+    proto 2 1
+    // smart_contracts/event_ticketing/contract.py:110
+    // assert self.is_initialized, "Event not initialized"
+    intc_0 // 0
+    bytec 10 // "is_initialized"
+    app_global_get_ex
+    assert // check self.is_initialized exists
+    assert // Event not initialized
+    // smart_contracts/event_ticketing/contract.py:111
+    // assert ticket_asset.id == self.ticket_asset_id, "Invalid ticket asset"
+    intc_0 // 0
+    bytec_2 // "ticket_asset_id"
+    app_global_get_ex
+    assert // check self.ticket_asset_id exists
+    frame_dig -1
+    ==
+    assert // Invalid ticket asset
+    // smart_contracts/event_ticketing/contract.py:112
+    // assert self.tickets_sold < self.total_supply, "All tickets sold out"
+    intc_0 // 0
+    bytec_0 // "tickets_sold"
+    app_global_get_ex
+    assert // check self.tickets_sold exists
+    intc_0 // 0
+    bytec_1 // "total_supply"
+    app_global_get_ex
+    assert // check self.total_supply exists
+    <
+    assert // All tickets sold out
+    // smart_contracts/event_ticketing/contract.py:114-116
+    // # Verify payment amount (must be exact ticket price + fees)
+    // # Add 1000 microALGOs for inner transaction fee
+    // required_payment = self.ticket_price + 1_000
+    intc_0 // 0
+    bytec 4 // "ticket_price"
+    app_global_get_ex
+    assert // check self.ticket_price exists
+    intc_2 // 1000
+    +
+    // smart_contracts/event_ticketing/contract.py:117
+    // assert payment.amount >= required_payment, "Insufficient payment"
+    frame_dig -2
+    gtxns Amount
+    dup
+    uncover 2
+    >=
+    assert // Insufficient payment
+    // smart_contracts/event_ticketing/contract.py:118
+    // assert payment.receiver == Global.current_application_address, "Invalid payment receiver"
+    frame_dig -2
+    gtxns Receiver
+    global CurrentApplicationAddress
+    ==
+    assert // Invalid payment receiver
+    // smart_contracts/event_ticketing/contract.py:120-126
+    // # Transfer ticket (ASA) to buyer
+    // itxn.AssetTransfer(
+    //     xfer_asset=ticket_asset,
+    //     asset_receiver=Txn.sender,
+    //     asset_amount=1,
+    //     fee=0,
+    // ).submit()
+    itxn_begin
+    // smart_contracts/event_ticketing/contract.py:123
+    // asset_receiver=Txn.sender,
+    txn Sender
+    // smart_contracts/event_ticketing/contract.py:124
+    // asset_amount=1,
+    intc_1 // 1
+    itxn_field AssetAmount
+    itxn_field AssetReceiver
+    frame_dig -1
+    itxn_field XferAsset
+    // smart_contracts/event_ticketing/contract.py:120-121
+    // # Transfer ticket (ASA) to buyer
+    // itxn.AssetTransfer(
+    intc_3 // axfer
+    itxn_field TypeEnum
+    // smart_contracts/event_ticketing/contract.py:125
+    // fee=0,
+    intc_0 // 0
+    itxn_field Fee
+    // smart_contracts/event_ticketing/contract.py:120-126
+    // # Transfer ticket (ASA) to buyer
+    // itxn.AssetTransfer(
+    //     xfer_asset=ticket_asset,
+    //     asset_receiver=Txn.sender,
+    //     asset_amount=1,
+    //     fee=0,
+    // ).submit()
+    itxn_submit
+    // smart_contracts/event_ticketing/contract.py:128-129
+    // # Increment tickets sold
+    // self.tickets_sold += 1
+    intc_0 // 0
+    bytec_0 // "tickets_sold"
+    app_global_get_ex
+    assert // check self.tickets_sold exists
+    intc_1 // 1
+    +
+    bytec_0 // "tickets_sold"
+    swap
+    app_global_put
+    // smart_contracts/event_ticketing/contract.py:131-132
+    // # Send payment to organizer (minus fees)
+    // payout_amount = payment.amount - 1_000  # Keep 1000 microALGOs for fees
+    intc_2 // 1000
+    -
+    // smart_contracts/event_ticketing/contract.py:133-137
+    // itxn.Payment(
+    //     receiver=self.organizer,
+    //     amount=payout_amount,
+    //     fee=0,
+    // ).submit()
+    itxn_begin
+    // smart_contracts/event_ticketing/contract.py:134
+    // receiver=self.organizer,
+    intc_0 // 0
+    bytec 8 // "organizer"
+    app_global_get_ex
+    assert // check self.organizer exists
+    itxn_field Receiver
+    itxn_field Amount
+    // smart_contracts/event_ticketing/contract.py:133
+    // itxn.Payment(
+    intc_1 // pay
+    itxn_field TypeEnum
+    // smart_contracts/event_ticketing/contract.py:136
+    // fee=0,
+    intc_0 // 0
+    itxn_field Fee
+    // smart_contracts/event_ticketing/contract.py:133-137
+    // itxn.Payment(
+    //     receiver=self.organizer,
+    //     amount=payout_amount,
+    //     fee=0,
+    // ).submit()
+    itxn_submit
+    // smart_contracts/event_ticketing/contract.py:139
+    // return arc4.String("Ticket purchased successfully")
+    pushbytes 0x001d5469636b657420707572636861736564207375636365737366756c6c79
+    retsub
+
+
+// smart_contracts.event_ticketing.contract.EventTicketing.get_event_info() -> bytes, bytes, bytes, bytes, bytes, bytes, bytes, bytes:
+get_event_info:
+    // smart_contracts/event_ticketing/contract.py:154
+    // arc4.String(self.event_name),
+    intc_0 // 0
+    bytec 5 // "event_name"
+    app_global_get_ex
+    assert // check self.event_name exists
+    dup
+    len
+    itob
+    extract 6 2
+    swap
+    concat
+    // smart_contracts/event_ticketing/contract.py:155
+    // arc4.String(self.event_date),
+    intc_0 // 0
+    bytec 6 // "event_date"
+    app_global_get_ex
+    assert // check self.event_date exists
+    dup
+    len
+    itob
+    extract 6 2
+    swap
+    concat
+    // smart_contracts/event_ticketing/contract.py:156
+    // arc4.String(self.venue),
+    intc_0 // 0
+    bytec 7 // "venue"
+    app_global_get_ex
+    assert // check self.venue exists
+    dup
+    len
+    itob
+    extract 6 2
+    swap
+    concat
+    // smart_contracts/event_ticketing/contract.py:157
+    // arc4.UInt64(self.ticket_price),
+    intc_0 // 0
+    bytec 4 // "ticket_price"
+    app_global_get_ex
+    assert // check self.ticket_price exists
+    itob
+    // smart_contracts/event_ticketing/contract.py:158
+    // arc4.UInt64(self.total_supply),
+    intc_0 // 0
+    bytec_1 // "total_supply"
+    app_global_get_ex
+    assert // check self.total_supply exists
+    itob
+    // smart_contracts/event_ticketing/contract.py:159
+    // arc4.UInt64(self.tickets_sold),
+    intc_0 // 0
+    bytec_0 // "tickets_sold"
+    app_global_get_ex
+    assert // check self.tickets_sold exists
+    itob
+    // smart_contracts/event_ticketing/contract.py:160
+    // arc4.UInt64(self.ticket_asset_id),
+    intc_0 // 0
+    bytec_2 // "ticket_asset_id"
+    app_global_get_ex
+    assert // check self.ticket_asset_id exists
+    itob
+    // smart_contracts/event_ticketing/contract.py:161
+    // arc4.String(self.organizer_type),
+    intc_0 // 0
+    bytec 9 // "organizer_type"
+    app_global_get_ex
+    assert // check self.organizer_type exists
+    dup
+    len
+    itob
+    extract 6 2
+    swap
+    concat
+    // smart_contracts/event_ticketing/contract.py:153-162
+    // return (
+    //     arc4.String(self.event_name),
+    //     arc4.String(self.event_date),
+    //     arc4.String(self.venue),
+    //     arc4.UInt64(self.ticket_price),
+    //     arc4.UInt64(self.total_supply),
+    //     arc4.UInt64(self.tickets_sold),
+    //     arc4.UInt64(self.ticket_asset_id),
+    //     arc4.String(self.organizer_type),
+    // )
+    retsub
+
+
+// smart_contracts.event_ticketing.contract.EventTicketing.get_tickets_remaining() -> bytes:
+get_tickets_remaining:
+    // smart_contracts/event_ticketing/contract.py:167
+    // return arc4.UInt64(self.total_supply - self.tickets_sold)
+    intc_0 // 0
+    bytec_1 // "total_supply"
+    app_global_get_ex
+    assert // check self.total_supply exists
+    intc_0 // 0
+    bytec_0 // "tickets_sold"
+    app_global_get_ex
+    assert // check self.tickets_sold exists
+    -
+    itob
+    retsub
+
+
+// smart_contracts.event_ticketing.contract.EventTicketing.opt_in_to_asset(ticket_asset: uint64) -> bytes:
+opt_in_to_asset:
+    // smart_contracts/event_ticketing/contract.py:169-170
+    // @arc4.abimethod
+    // def opt_in_to_asset(self, ticket_asset: Asset) -> arc4.String:
+    proto 1 1
+    // smart_contracts/event_ticketing/contract.py:175
+    // assert ticket_asset.id == self.ticket_asset_id, "Invalid ticket asset"
+    intc_0 // 0
+    bytec_2 // "ticket_asset_id"
+    app_global_get_ex
+    assert // check self.ticket_asset_id exists
+    frame_dig -1
+    ==
+    assert // Invalid ticket asset
+    // smart_contracts/event_ticketing/contract.py:177-182
+    // itxn.AssetTransfer(
+    //     xfer_asset=ticket_asset,
+    //     asset_receiver=Global.current_application_address,
+    //     asset_amount=0,
+    //     fee=0,
+    // ).submit()
+    itxn_begin
+    // smart_contracts/event_ticketing/contract.py:179
+    // asset_receiver=Global.current_application_address,
+    global CurrentApplicationAddress
+    // smart_contracts/event_ticketing/contract.py:180
+    // asset_amount=0,
+    intc_0 // 0
+    itxn_field AssetAmount
+    itxn_field AssetReceiver
+    frame_dig -1
+    itxn_field XferAsset
+    // smart_contracts/event_ticketing/contract.py:177
+    // itxn.AssetTransfer(
+    intc_3 // axfer
+    itxn_field TypeEnum
+    // smart_contracts/event_ticketing/contract.py:181
+    // fee=0,
+    intc_0 // 0
+    itxn_field Fee
+    // smart_contracts/event_ticketing/contract.py:177-182
+    // itxn.AssetTransfer(
+    //     xfer_asset=ticket_asset,
+    //     asset_receiver=Global.current_application_address,
+    //     asset_amount=0,
+    //     fee=0,
+    // ).submit()
+    itxn_submit
+    // smart_contracts/event_ticketing/contract.py:184
+    // return arc4.String("Contract opted in to asset")
+    pushbytes 0x001a436f6e7472616374206f7074656420696e20746f206173736574
+    retsub

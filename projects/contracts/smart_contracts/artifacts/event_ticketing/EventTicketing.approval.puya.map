@@ -1,0 +1,4479 @@
+{
+  "version": 3,
+  "sources": [
+    "../../event_ticketing/contract.py"
+  ],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAuBQ;;AAAkB;;AAAlB;AACA;;AAAkB;;AAAlB;AACA;;AAAa;;AAAb;AACA;;AAAoB;AAApB;AACA;AAAoB;AAApB;AACA;;AAAiB;;AAAjB;AACA;AAAuB;AAAvB;AACA;AAAoB;AAApB;AACA;;AAAsB;;AAAtB;AACA;;AAAsB;AAAtB;AAjBR;;AAAA;;;AAAA;;;;;;;;;;;;;;;;;;;;;;;;;;;AAAA;;;AAAA;;;;;;;;;;;;AAAA;;AAyJK;;AAAA;AAAA;AAAA;;AAAA;AAzJL;;;AAAA;AAAA;;AAyJK;;;AAAA;AAAA;AAAA;AAAA;AAAA;;AALA;;AAAA;AAAA;AAAA;;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;;AAvBA;;AAAA;AAAA;AAAA;;AAAA;AAAA;;;AAAA;;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;AAAA;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AA/CA;;AAAA;AAAA;AAAA;;AAAA;AA9EL;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;;AA8EK;;;AAAA;AAAA;AAAA;AAAA;AAAA;;AA3DA;;AAAA;AAAA;AAAA;;AAAA;AAAA;AAnBL;;;AAAA;;;AAAA;;;AAAA;;;AAAA;;;AAAA;;;AAmBK;;;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAL;;;AA0Be;;AAAA;AAAA;AAAuB;;;;AAAvB;AAAP;AACO;;AAAA;AAAP;AAAA;AAGkB;;AAAA;;;AAAlB;;AAAA;;AAAA;AACkB;;AAAA;;;AAAlB;;AAAA;AAAA;AACa;;AAAA;;;AAAb;;AAAA;AAAA;AACA;;AAAA;;AAAA;AACA;AAAA;;AAAA;AACA;;AAAiB;;AAAjB;AACsB;;AAAA;;;AAAtB;;AAAA;AAAA;AACA;AAAoB;AAApB;AACA;;AAAsB;AAAtB;AAIe;AACL;AAAA;AAAA;AAAA;AAKE;;AACA;;;;;;;;;;;;;AAHE;;;;;;;AADK;;;AADN;;;;;AAFE;;;;AAUP;;;AAVO;AAaf;;;AAAA;AAEmB;AAAA;AAAA;AAAA;AAAZ;AAAP;AAER;;;AAgBe;AAAA;;AAAA;AAAA;AAAP;AAC0B;AAAA;AAAA;AAAA;AAAnB;;AAAA;AAAP;AACO;AAAA;AAAA;AAAA;AAAoB;AAAA;AAAA;AAAA;AAApB;AAAP;AAImB;AAAA;;AAAA;AAAA;AAAoB;AAApB;AACZ;;AAAA;;AAAA;AAAA;;AAAA;AAAP;AACO;;AAAA;;AAAoB;;AAApB;AAAP;AAGA;AAEmB;;AACF;;;;;;;;;AAHjB;;;AAIQ;;;AAJR;AAQA;AAAA;AAAA;AAAA;AAAqB;AAArB;AAAA;AAAA;AAAA;AAGiC;AAAjB;AAChB;AACa;AAAA;;AAAA;AAAA;;;;;AADb;;;AAGQ;;;AAHR;AAMO;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAAP;AAegB;AAAA;;AAAA;AAAA;AAAZ;AAAA;AAAA;AAAA;;;AAAA;AAAA;AACY;AAAA;;AAAA;AAAA;AAAZ;AAAA;AAAA;AAAA;;;AAAA;AAAA;AACY;AAAA;;AAAA;AAAA;AAAZ;AAAA;AAAA;AAAA;;;AAAA;AAAA;AACY;AAAA;;AAAA;AAAA;AAAZ;AACY;AAAA;AAAA;AAAA;AAAZ;AACY;AAAA;AAAA;AAAA;AAAZ;AACY;AAAA;AAAA;AAAA;AAAZ;AACY;AAAA;;AAAA;AAAA;AAAZ;AAAA;AAAA;AAAA;;;AAAA;AAAA;AARJ;AAcmB;AAAA;AAAA;AAAA;AAAoB;AAAA;AAAA;AAAA;AAApB;AAAZ;AAAP;AAER;;;AAMkC;AAAA;AAAA;AAAA;AAAnB;;AAAA;AAAP;AAEA;AAEmB;;AACF;;;;;;;;;AAHjB;;;AAIQ;;;AAJR;AAOO;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAAP",
+  "op_pc_offset": 0,
+  "pc_events": {
+    "1": {
+      "subroutine": "smart_contracts.event_ticketing.contract.EventTicketing.__algopy_entrypoint_with_init",
+      "params": {},
+      "block": "main",
+      "stack_in": [],
+      "op": "intcblock 0 1 1000 4"
+    },
+    "8": {
+      "op": "bytecblock \"tickets_sold\" \"total_supply\" \"ticket_asset_id\" 0x151f7c75 \"ticket_price\" \"event_name\" \"event_date\" \"venue\" \"organizer\" \"organizer_type\" \"is_initialized\""
+    },
+    "138": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "140": {
+      "op": "bnz main_after_if_else@2",
+      "stack_out": []
+    },
+    "143": {
+      "op": "bytec 5 // \"event_name\"",
+      "defined_out": [
+        "\"event_name\""
+      ],
+      "stack_out": [
+        "\"event_name\""
+      ]
+    },
+    "145": {
+      "op": "pushbytes \"\"",
+      "defined_out": [
+        "\"\"",
+        "\"event_name\""
+      ],
+      "stack_out": [
+        "\"event_name\"",
+        "\"\""
+      ]
+    },
+    "147": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "148": {
+      "op": "bytec 6 // \"event_date\"",
+      "defined_out": [
+        "\"event_date\""
+      ],
+      "stack_out": [
+        "\"event_date\""
+      ]
+    },
+    "150": {
+      "op": "pushbytes \"\"",
+      "stack_out": [
+        "\"event_date\"",
+        "\"\""
+      ]
+    },
+    "152": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "153": {
+      "op": "bytec 7 // \"venue\"",
+      "defined_out": [
+        "\"venue\""
+      ],
+      "stack_out": [
+        "\"venue\""
+      ]
+    },
+    "155": {
+      "op": "pushbytes \"\"",
+      "stack_out": [
+        "\"venue\"",
+        "\"\""
+      ]
+    },
+    "157": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "158": {
+      "op": "bytec 4 // \"ticket_price\"",
+      "defined_out": [
+        "\"ticket_price\""
+      ],
+      "stack_out": [
+        "\"ticket_price\""
+      ]
+    },
+    "160": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "\"ticket_price\"",
+        "0"
+      ],
+      "stack_out": [
+        "\"ticket_price\"",
+        "0"
+      ]
+    },
+    "161": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "162": {
+      "op": "bytec_1 // \"total_supply\"",
+      "defined_out": [
+        "\"total_supply\""
+      ],
+      "stack_out": [
+        "\"total_supply\""
+      ]
+    },
+    "163": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "\"total_supply\"",
+        "0"
+      ]
+    },
+    "164": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "165": {
+      "op": "bytec 8 // \"organizer\"",
+      "defined_out": [
+        "\"organizer\""
+      ],
+      "stack_out": [
+        "\"organizer\""
+      ]
+    },
+    "167": {
+      "op": "global ZeroAddress",
+      "defined_out": [
+        "\"organizer\"",
+        "new_state_value%0#0"
+      ],
+      "stack_out": [
+        "\"organizer\"",
+        "new_state_value%0#0"
+      ]
+    },
+    "169": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "170": {
+      "op": "bytec_2 // \"ticket_asset_id\"",
+      "defined_out": [
+        "\"ticket_asset_id\""
+      ],
+      "stack_out": [
+        "\"ticket_asset_id\""
+      ]
+    },
+    "171": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "\"ticket_asset_id\"",
+        "0"
+      ]
+    },
+    "172": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "173": {
+      "op": "bytec_0 // \"tickets_sold\"",
+      "defined_out": [
+        "\"tickets_sold\""
+      ],
+      "stack_out": [
+        "\"tickets_sold\""
+      ]
+    },
+    "174": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "\"tickets_sold\"",
+        "0"
+      ]
+    },
+    "175": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "176": {
+      "op": "bytec 9 // \"organizer_type\"",
+      "defined_out": [
+        "\"organizer_type\""
+      ],
+      "stack_out": [
+        "\"organizer_type\""
+      ]
+    },
+    "178": {
+      "op": "pushbytes \"\"",
+      "stack_out": [
+        "\"organizer_type\"",
+        "\"\""
+      ]
+    },
+    "180": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "181": {
+      "op": "bytec 10 // \"is_initialized\"",
+      "defined_out": [
+        "\"is_initialized\""
+      ],
+      "stack_out": [
+        "\"is_initialized\""
+      ]
+    },
+    "183": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "\"is_initialized\"",
+        "0"
+      ]
+    },
+    "184": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "185": {
+      "block": "main_after_if_else@2",
+      "stack_in": [],
+      "op": "txn NumAppArgs",
+      "defined_out": [
+        "tmp%0#2"
+      ],
+      "stack_out": [
+        "tmp%0#2"
+      ]
+    },
+    "187": {
+      "op": "bz main_after_if_else@10",
+      "stack_out": []
+    },
+    "190": {
+      "op": "pushbytess 0x3e63ce29 0x756712f5 0xc6f1f77a 0xd1f34d56 0x5638528b // method \"create_event(string,string,string,uint64,uint64,string)uint64\", method \"buy_ticket(pay,asset)string\", method \"get_event_info()(string,string,string,uint64,uint64,uint64,uint64,string)\", method \"get_tickets_remaining()uint64\", method \"opt_in_to_asset(asset)string\"",
+      "defined_out": [
+        "Method(buy_ticket(pay,asset)string)",
+        "Method(create_event(string,string,string,uint64,uint64,string)uint64)",
+        "Method(get_event_info()(string,string,string,uint64,uint64,uint64,uint64,string))",
+        "Method(get_tickets_remaining()uint64)",
+        "Method(opt_in_to_asset(asset)string)"
+      ],
+      "stack_out": [
+        "Method(create_event(string,string,string,uint64,uint64,string)uint64)",
+        "Method(buy_ticket(pay,asset)string)",
+        "Method(get_event_info()(string,string,string,uint64,uint64,uint64,uint64,string))",
+        "Method(get_tickets_remaining()uint64)",
+        "Method(opt_in_to_asset(asset)string)"
+      ]
+    },
+    "217": {
+      "op": "txna ApplicationArgs 0",
+      "defined_out": [
+        "Method(buy_ticket(pay,asset)string)",
+        "Method(create_event(string,string,string,uint64,uint64,string)uint64)",
+        "Method(get_event_info()(string,string,string,uint64,uint64,uint64,uint64,string))",
+        "Method(get_tickets_remaining()uint64)",
+        "Method(opt_in_to_asset(asset)string)",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "Method(create_event(string,string,string,uint64,uint64,string)uint64)",
+        "Method(buy_ticket(pay,asset)string)",
+        "Method(get_event_info()(string,string,string,uint64,uint64,uint64,uint64,string))",
+        "Method(get_tickets_remaining()uint64)",
+        "Method(opt_in_to_asset(asset)string)",
+        "tmp%2#0"
+      ]
+    },
+    "220": {
+      "op": "match main_create_event_route@5 main_buy_ticket_route@6 main_get_event_info_route@7 main_get_tickets_remaining_route@8 main_opt_in_to_asset_route@9",
+      "stack_out": []
+    },
+    "232": {
+      "block": "main_after_if_else@10",
+      "stack_in": [],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "233": {
+      "op": "return",
+      "stack_out": []
+    },
+    "234": {
+      "block": "main_opt_in_to_asset_route@9",
+      "stack_in": [],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%33#0"
+      ],
+      "stack_out": [
+        "tmp%33#0"
+      ]
+    },
+    "236": {
+      "op": "!",
+      "defined_out": [
+        "tmp%34#0"
+      ],
+      "stack_out": [
+        "tmp%34#0"
+      ]
+    },
+    "237": {
+      "error": "OnCompletion is not NoOp",
+      "op": "assert // OnCompletion is not NoOp",
+      "stack_out": []
+    },
+    "238": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%35#0"
+      ],
+      "stack_out": [
+        "tmp%35#0"
+      ]
+    },
+    "240": {
+      "error": "can only call when not creating",
+      "op": "assert // can only call when not creating",
+      "stack_out": []
+    },
+    "241": {
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "reinterpret_bytes[1]%1#0"
+      ],
+      "stack_out": [
+        "reinterpret_bytes[1]%1#0"
+      ]
+    },
+    "244": {
+      "op": "btoi",
+      "defined_out": [
+        "tmp%37#0"
+      ],
+      "stack_out": [
+        "tmp%37#0"
+      ]
+    },
+    "245": {
+      "op": "txnas Assets",
+      "defined_out": [
+        "tmp%38#0"
+      ],
+      "stack_out": [
+        "tmp%38#0"
+      ]
+    },
+    "247": {
+      "callsub": "smart_contracts.event_ticketing.contract.EventTicketing.opt_in_to_asset",
+      "op": "callsub opt_in_to_asset",
+      "defined_out": [
+        "tmp%39#0"
+      ],
+      "stack_out": [
+        "tmp%39#0"
+      ]
+    },
+    "250": {
+      "op": "bytec_3 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "tmp%39#0"
+      ],
+      "stack_out": [
+        "tmp%39#0",
+        "0x151f7c75"
+      ]
+    },
+    "251": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "tmp%39#0"
+      ]
+    },
+    "252": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%40#0"
+      ],
+      "stack_out": [
+        "tmp%40#0"
+      ]
+    },
+    "253": {
+      "op": "log",
+      "stack_out": []
+    },
+    "254": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "255": {
+      "op": "return",
+      "stack_out": []
+    },
+    "256": {
+      "block": "main_get_tickets_remaining_route@8",
+      "stack_in": [],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%27#0"
+      ],
+      "stack_out": [
+        "tmp%27#0"
+      ]
+    },
+    "258": {
+      "op": "!",
+      "defined_out": [
+        "tmp%28#0"
+      ],
+      "stack_out": [
+        "tmp%28#0"
+      ]
+    },
+    "259": {
+      "error": "OnCompletion is not NoOp",
+      "op": "assert // OnCompletion is not NoOp",
+      "stack_out": []
+    },
+    "260": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%29#0"
+      ],
+      "stack_out": [
+        "tmp%29#0"
+      ]
+    },
+    "262": {
+      "error": "can only call when not creating",
+      "op": "assert // can only call when not creating",
+      "stack_out": []
+    },
+    "263": {
+      "callsub": "smart_contracts.event_ticketing.contract.EventTicketing.get_tickets_remaining",
+      "op": "callsub get_tickets_remaining",
+      "defined_out": [
+        "tmp%31#0"
+      ],
+      "stack_out": [
+        "tmp%31#0"
+      ]
+    },
+    "266": {
+      "op": "bytec_3 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "tmp%31#0"
+      ],
+      "stack_out": [
+        "tmp%31#0",
+        "0x151f7c75"
+      ]
+    },
+    "267": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "tmp%31#0"
+      ]
+    },
+    "268": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%32#0"
+      ],
+      "stack_out": [
+        "tmp%32#0"
+      ]
+    },
+    "269": {
+      "op": "log",
+      "stack_out": []
+    },
+    "270": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "271": {
+      "op": "return",
+      "stack_out": []
+    },
+    "272": {
+      "block": "main_get_event_info_route@7",
+      "stack_in": [],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%22#0"
+      ],
+      "stack_out": [
+        "tmp%22#0"
+      ]
+    },
+    "274": {
+      "op": "!",
+      "defined_out": [
+        "tmp%23#0"
+      ],
+      "stack_out": [
+        "tmp%23#0"
+      ]
+    },
+    "275": {
+      "error": "OnCompletion is not NoOp",
+      "op": "assert // OnCompletion is not NoOp",
+      "stack_out": []
+    },
+    "276": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%24#0"
+      ],
+      "stack_out": [
+        "tmp%24#0"
+      ]
+    },
+    "278": {
+      "error": "can only call when not creating",
+      "op": "assert // can only call when not creating",
+      "stack_out": []
+    },
+    "279": {
+      "callsub": "smart_contracts.event_ticketing.contract.EventTicketing.get_event_info",
+      "op": "callsub get_event_info",
+      "defined_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0"
+      ]
+    },
+    "282": {
+      "op": "dig 7",
+      "defined_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%0#0 (copy)",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "elements_to_encode%0#0 (copy)"
+      ]
+    },
+    "284": {
+      "op": "len",
+      "defined_out": [
+        "data_length%0#0",
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "data_length%0#0"
+      ]
+    },
+    "285": {
+      "op": "pushint 40 // 40",
+      "defined_out": [
+        "40",
+        "data_length%0#0",
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "data_length%0#0",
+        "40"
+      ]
+    },
+    "287": {
+      "op": "+",
+      "defined_out": [
+        "current_tail_offset%1#0",
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "current_tail_offset%1#0"
+      ]
+    },
+    "288": {
+      "op": "dup",
+      "defined_out": [
+        "current_tail_offset%1#0",
+        "current_tail_offset%1#0 (copy)",
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "current_tail_offset%1#0",
+        "current_tail_offset%1#0 (copy)"
+      ]
+    },
+    "289": {
+      "op": "itob",
+      "defined_out": [
+        "as_bytes%1#0",
+        "current_tail_offset%1#0",
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "current_tail_offset%1#0",
+        "as_bytes%1#0"
+      ]
+    },
+    "290": {
+      "op": "extract 6 2",
+      "defined_out": [
+        "current_tail_offset%1#0",
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "offset_as_uint16%1#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "current_tail_offset%1#0",
+        "offset_as_uint16%1#0"
+      ]
+    },
+    "293": {
+      "op": "pushbytes 0x0028",
+      "defined_out": [
+        "0x0028",
+        "current_tail_offset%1#0",
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "offset_as_uint16%1#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "current_tail_offset%1#0",
+        "offset_as_uint16%1#0",
+        "0x0028"
+      ]
+    },
+    "297": {
+      "op": "swap",
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "current_tail_offset%1#0",
+        "0x0028",
+        "offset_as_uint16%1#0"
+      ]
+    },
+    "298": {
+      "op": "concat",
+      "defined_out": [
+        "current_tail_offset%1#0",
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%2#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "current_tail_offset%1#0",
+        "encoded_tuple_buffer%2#0"
+      ]
+    },
+    "299": {
+      "op": "dig 8",
+      "defined_out": [
+        "current_tail_offset%1#0",
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%1#0 (copy)",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%2#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "current_tail_offset%1#0",
+        "encoded_tuple_buffer%2#0",
+        "elements_to_encode%1#0 (copy)"
+      ]
+    },
+    "301": {
+      "op": "len",
+      "defined_out": [
+        "current_tail_offset%1#0",
+        "data_length%1#0",
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%2#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "current_tail_offset%1#0",
+        "encoded_tuple_buffer%2#0",
+        "data_length%1#0"
+      ]
+    },
+    "302": {
+      "op": "uncover 2",
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%2#0",
+        "data_length%1#0",
+        "current_tail_offset%1#0"
+      ]
+    },
+    "304": {
+      "op": "+",
+      "defined_out": [
+        "current_tail_offset%2#0",
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%2#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%2#0",
+        "current_tail_offset%2#0"
+      ]
+    },
+    "305": {
+      "op": "dup",
+      "defined_out": [
+        "current_tail_offset%2#0",
+        "current_tail_offset%2#0 (copy)",
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%2#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%2#0",
+        "current_tail_offset%2#0",
+        "current_tail_offset%2#0 (copy)"
+      ]
+    },
+    "306": {
+      "op": "itob",
+      "defined_out": [
+        "as_bytes%2#0",
+        "current_tail_offset%2#0",
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%2#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%2#0",
+        "current_tail_offset%2#0",
+        "as_bytes%2#0"
+      ]
+    },
+    "307": {
+      "op": "extract 6 2",
+      "defined_out": [
+        "current_tail_offset%2#0",
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%2#0",
+        "offset_as_uint16%2#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%2#0",
+        "current_tail_offset%2#0",
+        "offset_as_uint16%2#0"
+      ]
+    },
+    "310": {
+      "op": "uncover 2",
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "current_tail_offset%2#0",
+        "offset_as_uint16%2#0",
+        "encoded_tuple_buffer%2#0"
+      ]
+    },
+    "312": {
+      "op": "swap",
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "current_tail_offset%2#0",
+        "encoded_tuple_buffer%2#0",
+        "offset_as_uint16%2#0"
+      ]
+    },
+    "313": {
+      "op": "concat",
+      "defined_out": [
+        "current_tail_offset%2#0",
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%3#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "current_tail_offset%2#0",
+        "encoded_tuple_buffer%3#0"
+      ]
+    },
+    "314": {
+      "op": "dig 7",
+      "defined_out": [
+        "current_tail_offset%2#0",
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%2#0 (copy)",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%3#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "current_tail_offset%2#0",
+        "encoded_tuple_buffer%3#0",
+        "elements_to_encode%2#0 (copy)"
+      ]
+    },
+    "316": {
+      "op": "len",
+      "defined_out": [
+        "current_tail_offset%2#0",
+        "data_length%2#0",
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%3#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "current_tail_offset%2#0",
+        "encoded_tuple_buffer%3#0",
+        "data_length%2#0"
+      ]
+    },
+    "317": {
+      "op": "uncover 2",
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%3#0",
+        "data_length%2#0",
+        "current_tail_offset%2#0"
+      ]
+    },
+    "319": {
+      "op": "+",
+      "defined_out": [
+        "current_tail_offset%3#0",
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%3#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%3#0",
+        "current_tail_offset%3#0"
+      ]
+    },
+    "320": {
+      "op": "swap",
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%3#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "current_tail_offset%3#0",
+        "encoded_tuple_buffer%3#0"
+      ]
+    },
+    "321": {
+      "op": "uncover 6",
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "current_tail_offset%3#0",
+        "encoded_tuple_buffer%3#0",
+        "elements_to_encode%3#0"
+      ]
+    },
+    "323": {
+      "op": "concat",
+      "defined_out": [
+        "current_tail_offset%3#0",
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%4#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%4#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "current_tail_offset%3#0",
+        "encoded_tuple_buffer%4#0"
+      ]
+    },
+    "324": {
+      "op": "uncover 5",
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "current_tail_offset%3#0",
+        "encoded_tuple_buffer%4#0",
+        "elements_to_encode%4#0"
+      ]
+    },
+    "326": {
+      "op": "concat",
+      "defined_out": [
+        "current_tail_offset%3#0",
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%5#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%5#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "current_tail_offset%3#0",
+        "encoded_tuple_buffer%5#0"
+      ]
+    },
+    "327": {
+      "op": "uncover 4",
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "current_tail_offset%3#0",
+        "encoded_tuple_buffer%5#0",
+        "elements_to_encode%5#0"
+      ]
+    },
+    "329": {
+      "op": "concat",
+      "defined_out": [
+        "current_tail_offset%3#0",
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%6#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%6#0",
+        "elements_to_encode%7#0",
+        "current_tail_offset%3#0",
+        "encoded_tuple_buffer%6#0"
+      ]
+    },
+    "330": {
+      "op": "uncover 3",
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%7#0",
+        "current_tail_offset%3#0",
+        "encoded_tuple_buffer%6#0",
+        "elements_to_encode%6#0"
+      ]
+    },
+    "332": {
+      "op": "concat",
+      "defined_out": [
+        "current_tail_offset%3#0",
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%7#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%7#0",
+        "current_tail_offset%3#0",
+        "encoded_tuple_buffer%7#0"
+      ]
+    },
+    "333": {
+      "op": "swap",
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%7#0",
+        "current_tail_offset%3#0"
+      ]
+    },
+    "334": {
+      "op": "itob",
+      "defined_out": [
+        "as_bytes%3#0",
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%7#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%7#0",
+        "as_bytes%3#0"
+      ]
+    },
+    "335": {
+      "op": "extract 6 2",
+      "defined_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%7#0",
+        "offset_as_uint16%3#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%7#0",
+        "offset_as_uint16%3#0"
+      ]
+    },
+    "338": {
+      "op": "concat",
+      "defined_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%8#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%0#0",
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%8#0"
+      ]
+    },
+    "339": {
+      "op": "uncover 4",
+      "stack_out": [
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%8#0",
+        "elements_to_encode%0#0"
+      ]
+    },
+    "341": {
+      "op": "concat",
+      "defined_out": [
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%9#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%1#0",
+        "elements_to_encode%2#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%9#0"
+      ]
+    },
+    "342": {
+      "op": "uncover 3",
+      "stack_out": [
+        "elements_to_encode%2#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%9#0",
+        "elements_to_encode%1#0"
+      ]
+    },
+    "344": {
+      "op": "concat",
+      "defined_out": [
+        "elements_to_encode%2#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%10#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%2#0",
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%10#0"
+      ]
+    },
+    "345": {
+      "op": "uncover 2",
+      "stack_out": [
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%10#0",
+        "elements_to_encode%2#0"
+      ]
+    },
+    "347": {
+      "op": "concat",
+      "defined_out": [
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%11#0"
+      ],
+      "stack_out": [
+        "elements_to_encode%7#0",
+        "encoded_tuple_buffer%11#0"
+      ]
+    },
+    "348": {
+      "op": "swap",
+      "stack_out": [
+        "encoded_tuple_buffer%11#0",
+        "elements_to_encode%7#0"
+      ]
+    },
+    "349": {
+      "op": "concat",
+      "defined_out": [
+        "encoded_tuple_buffer%12#0"
+      ],
+      "stack_out": [
+        "encoded_tuple_buffer%12#0"
+      ]
+    },
+    "350": {
+      "op": "bytec_3 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "encoded_tuple_buffer%12#0"
+      ],
+      "stack_out": [
+        "encoded_tuple_buffer%12#0",
+        "0x151f7c75"
+      ]
+    },
+    "351": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "encoded_tuple_buffer%12#0"
+      ]
+    },
+    "352": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%26#0"
+      ],
+      "stack_out": [
+        "tmp%26#0"
+      ]
+    },
+    "353": {
+      "op": "log",
+      "stack_out": []
+    },
+    "354": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "355": {
+      "op": "return",
+      "stack_out": []
+    },
+    "356": {
+      "block": "main_buy_ticket_route@6",
+      "stack_in": [],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%13#0"
+      ],
+      "stack_out": [
+        "tmp%13#0"
+      ]
+    },
+    "358": {
+      "op": "!",
+      "defined_out": [
+        "tmp%14#0"
+      ],
+      "stack_out": [
+        "tmp%14#0"
+      ]
+    },
+    "359": {
+      "error": "OnCompletion is not NoOp",
+      "op": "assert // OnCompletion is not NoOp",
+      "stack_out": []
+    },
+    "360": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%15#0"
+      ],
+      "stack_out": [
+        "tmp%15#0"
+      ]
+    },
+    "362": {
+      "error": "can only call when not creating",
+      "op": "assert // can only call when not creating",
+      "stack_out": []
+    },
+    "363": {
+      "op": "txn GroupIndex",
+      "defined_out": [
+        "tmp%17#0"
+      ],
+      "stack_out": [
+        "tmp%17#0"
+      ]
+    },
+    "365": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1",
+        "tmp%17#0"
+      ],
+      "stack_out": [
+        "tmp%17#0",
+        "1"
+      ]
+    },
+    "366": {
+      "op": "-",
+      "defined_out": [
+        "gtxn_idx%0#0"
+      ],
+      "stack_out": [
+        "gtxn_idx%0#0"
+      ]
+    },
+    "367": {
+      "op": "dup",
+      "defined_out": [
+        "gtxn_idx%0#0",
+        "gtxn_idx%0#0 (copy)"
+      ],
+      "stack_out": [
+        "gtxn_idx%0#0",
+        "gtxn_idx%0#0 (copy)"
+      ]
+    },
+    "368": {
+      "op": "gtxns TypeEnum",
+      "defined_out": [
+        "gtxn_idx%0#0",
+        "gtxn_type%0#0"
+      ],
+      "stack_out": [
+        "gtxn_idx%0#0",
+        "gtxn_type%0#0"
+      ]
+    },
+    "370": {
+      "op": "intc_1 // pay",
+      "defined_out": [
+        "gtxn_idx%0#0",
+        "gtxn_type%0#0",
+        "pay"
+      ],
+      "stack_out": [
+        "gtxn_idx%0#0",
+        "gtxn_type%0#0",
+        "pay"
+      ]
+    },
+    "371": {
+      "op": "==",
+      "defined_out": [
+        "gtxn_idx%0#0",
+        "gtxn_type_matches%0#0"
+      ],
+      "stack_out": [
+        "gtxn_idx%0#0",
+        "gtxn_type_matches%0#0"
+      ]
+    },
+    "372": {
+      "error": "transaction type is pay",
+      "op": "assert // transaction type is pay",
+      "stack_out": [
+        "gtxn_idx%0#0"
+      ]
+    },
+    "373": {
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "gtxn_idx%0#0",
+        "reinterpret_bytes[1]%0#0"
+      ],
+      "stack_out": [
+        "gtxn_idx%0#0",
+        "reinterpret_bytes[1]%0#0"
+      ]
+    },
+    "376": {
+      "op": "btoi",
+      "defined_out": [
+        "gtxn_idx%0#0",
+        "tmp%18#0"
+      ],
+      "stack_out": [
+        "gtxn_idx%0#0",
+        "tmp%18#0"
+      ]
+    },
+    "377": {
+      "op": "txnas Assets",
+      "defined_out": [
+        "gtxn_idx%0#0",
+        "tmp%19#0"
+      ],
+      "stack_out": [
+        "gtxn_idx%0#0",
+        "tmp%19#0"
+      ]
+    },
+    "379": {
+      "callsub": "smart_contracts.event_ticketing.contract.EventTicketing.buy_ticket",
+      "op": "callsub buy_ticket",
+      "defined_out": [
+        "tmp%20#0"
+      ],
+      "stack_out": [
+        "tmp%20#0"
+      ]
+    },
+    "382": {
+      "op": "bytec_3 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "tmp%20#0"
+      ],
+      "stack_out": [
+        "tmp%20#0",
+        "0x151f7c75"
+      ]
+    },
+    "383": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "tmp%20#0"
+      ]
+    },
+    "384": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%21#0"
+      ],
+      "stack_out": [
+        "tmp%21#0"
+      ]
+    },
+    "385": {
+      "op": "log",
+      "stack_out": []
+    },
+    "386": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "387": {
+      "op": "return",
+      "stack_out": []
+    },
+    "388": {
+      "block": "main_create_event_route@5",
+      "stack_in": [],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%3#0"
+      ]
+    },
+    "390": {
+      "op": "!",
+      "defined_out": [
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tmp%4#0"
+      ]
+    },
+    "391": {
+      "error": "OnCompletion is not NoOp",
+      "op": "assert // OnCompletion is not NoOp",
+      "stack_out": []
+    },
+    "392": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "tmp%5#0"
+      ]
+    },
+    "394": {
+      "op": "!",
+      "defined_out": [
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "tmp%6#0"
+      ]
+    },
+    "395": {
+      "error": "can only call when creating",
+      "op": "assert // can only call when creating",
+      "stack_out": []
+    },
+    "396": {
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "tmp%7#0"
+      ],
+      "stack_out": [
+        "tmp%7#0"
+      ]
+    },
+    "399": {
+      "op": "txna ApplicationArgs 2",
+      "defined_out": [
+        "tmp%7#0",
+        "tmp%8#0"
+      ],
+      "stack_out": [
+        "tmp%7#0",
+        "tmp%8#0"
+      ]
+    },
+    "402": {
+      "op": "txna ApplicationArgs 3",
+      "defined_out": [
+        "tmp%7#0",
+        "tmp%8#0",
+        "tmp%9#0"
+      ],
+      "stack_out": [
+        "tmp%7#0",
+        "tmp%8#0",
+        "tmp%9#0"
+      ]
+    },
+    "405": {
+      "op": "txna ApplicationArgs 4",
+      "defined_out": [
+        "reinterpret_bytes[8]%0#0",
+        "tmp%7#0",
+        "tmp%8#0",
+        "tmp%9#0"
+      ],
+      "stack_out": [
+        "tmp%7#0",
+        "tmp%8#0",
+        "tmp%9#0",
+        "reinterpret_bytes[8]%0#0"
+      ]
+    },
+    "408": {
+      "op": "txna ApplicationArgs 5",
+      "defined_out": [
+        "reinterpret_bytes[8]%0#0",
+        "reinterpret_bytes[8]%1#0",
+        "tmp%7#0",
+        "tmp%8#0",
+        "tmp%9#0"
+      ],
+      "stack_out": [
+        "tmp%7#0",
+        "tmp%8#0",
+        "tmp%9#0",
+        "reinterpret_bytes[8]%0#0",
+        "reinterpret_bytes[8]%1#0"
+      ]
+    },
+    "411": {
+      "op": "txna ApplicationArgs 6",
+      "defined_out": [
+        "reinterpret_bytes[8]%0#0",
+        "reinterpret_bytes[8]%1#0",
+        "tmp%10#0",
+        "tmp%7#0",
+        "tmp%8#0",
+        "tmp%9#0"
+      ],
+      "stack_out": [
+        "tmp%7#0",
+        "tmp%8#0",
+        "tmp%9#0",
+        "reinterpret_bytes[8]%0#0",
+        "reinterpret_bytes[8]%1#0",
+        "tmp%10#0"
+      ]
+    },
+    "414": {
+      "callsub": "smart_contracts.event_ticketing.contract.EventTicketing.create_event",
+      "op": "callsub create_event",
+      "defined_out": [
+        "tmp%11#0"
+      ],
+      "stack_out": [
+        "tmp%11#0"
+      ]
+    },
+    "417": {
+      "op": "bytec_3 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "tmp%11#0"
+      ],
+      "stack_out": [
+        "tmp%11#0",
+        "0x151f7c75"
+      ]
+    },
+    "418": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "tmp%11#0"
+      ]
+    },
+    "419": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%12#0"
+      ],
+      "stack_out": [
+        "tmp%12#0"
+      ]
+    },
+    "420": {
+      "op": "log",
+      "stack_out": []
+    },
+    "421": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "422": {
+      "op": "return",
+      "stack_out": []
+    },
+    "423": {
+      "subroutine": "smart_contracts.event_ticketing.contract.EventTicketing.create_event",
+      "params": {
+        "event_name#0": "bytes",
+        "event_date#0": "bytes",
+        "venue#0": "bytes",
+        "ticket_price#0": "bytes",
+        "total_supply#0": "bytes",
+        "organizer_type#0": "bytes"
+      },
+      "block": "create_event",
+      "stack_in": [],
+      "op": "proto 6 1"
+    },
+    "426": {
+      "op": "frame_dig -3",
+      "defined_out": [
+        "ticket_price#0 (copy)"
+      ],
+      "stack_out": [
+        "ticket_price#0 (copy)"
+      ]
+    },
+    "428": {
+      "op": "btoi",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "429": {
+      "op": "dup",
+      "defined_out": [
+        "tmp%0#0",
+        "tmp%0#0 (copy)"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%0#0 (copy)"
+      ]
+    },
+    "430": {
+      "op": "pushint 100000 // 100000",
+      "defined_out": [
+        "100000",
+        "tmp%0#0",
+        "tmp%0#0 (copy)"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%0#0 (copy)",
+        "100000"
+      ]
+    },
+    "434": {
+      "op": ">=",
+      "defined_out": [
+        "tmp%0#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%1#0"
+      ]
+    },
+    "435": {
+      "error": "Ticket price must be at least 0.1 ALGO",
+      "op": "assert // Ticket price must be at least 0.1 ALGO",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "436": {
+      "op": "frame_dig -2",
+      "defined_out": [
+        "tmp%0#0",
+        "total_supply#0 (copy)"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "total_supply#0 (copy)"
+      ]
+    },
+    "438": {
+      "op": "btoi",
+      "defined_out": [
+        "tmp%0#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%2#0"
+      ]
+    },
+    "439": {
+      "op": "dup",
+      "defined_out": [
+        "tmp%0#0",
+        "tmp%2#0",
+        "tmp%2#0 (copy)"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%2#0",
+        "tmp%2#0 (copy)"
+      ]
+    },
+    "440": {
+      "error": "Total supply must be greater than 0",
+      "op": "assert // Total supply must be greater than 0",
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%2#0"
+      ]
+    },
+    "441": {
+      "op": "frame_dig -6",
+      "defined_out": [
+        "event_name#0 (copy)",
+        "tmp%0#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%2#0",
+        "event_name#0 (copy)"
+      ]
+    },
+    "443": {
+      "op": "extract 2 0",
+      "defined_out": [
+        "new_state_value%0#0",
+        "tmp%0#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%2#0",
+        "new_state_value%0#0"
+      ]
+    },
+    "446": {
+      "op": "bytec 5 // \"event_name\"",
+      "defined_out": [
+        "\"event_name\"",
+        "new_state_value%0#0",
+        "tmp%0#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%2#0",
+        "new_state_value%0#0",
+        "\"event_name\""
+      ]
+    },
+    "448": {
+      "op": "dig 1",
+      "defined_out": [
+        "\"event_name\"",
+        "new_state_value%0#0",
+        "new_state_value%0#0 (copy)",
+        "tmp%0#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%2#0",
+        "new_state_value%0#0",
+        "\"event_name\"",
+        "new_state_value%0#0 (copy)"
+      ]
+    },
+    "450": {
+      "op": "app_global_put",
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%2#0",
+        "new_state_value%0#0"
+      ]
+    },
+    "451": {
+      "op": "frame_dig -5",
+      "defined_out": [
+        "event_date#0 (copy)",
+        "new_state_value%0#0",
+        "tmp%0#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%2#0",
+        "new_state_value%0#0",
+        "event_date#0 (copy)"
+      ]
+    },
+    "453": {
+      "op": "extract 2 0",
+      "defined_out": [
+        "new_state_value%0#0",
+        "new_state_value%1#0",
+        "tmp%0#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%2#0",
+        "new_state_value%0#0",
+        "new_state_value%1#0"
+      ]
+    },
+    "456": {
+      "op": "bytec 6 // \"event_date\"",
+      "defined_out": [
+        "\"event_date\"",
+        "new_state_value%0#0",
+        "new_state_value%1#0",
+        "tmp%0#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%2#0",
+        "new_state_value%0#0",
+        "new_state_value%1#0",
+        "\"event_date\""
+      ]
+    },
+    "458": {
+      "op": "swap",
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%2#0",
+        "new_state_value%0#0",
+        "\"event_date\"",
+        "new_state_value%1#0"
+      ]
+    },
+    "459": {
+      "op": "app_global_put",
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%2#0",
+        "new_state_value%0#0"
+      ]
+    },
+    "460": {
+      "op": "frame_dig -4",
+      "defined_out": [
+        "new_state_value%0#0",
+        "tmp%0#0",
+        "tmp%2#0",
+        "venue#0 (copy)"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%2#0",
+        "new_state_value%0#0",
+        "venue#0 (copy)"
+      ]
+    },
+    "462": {
+      "op": "extract 2 0",
+      "defined_out": [
+        "new_state_value%0#0",
+        "new_state_value%2#0",
+        "tmp%0#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%2#0",
+        "new_state_value%0#0",
+        "new_state_value%2#0"
+      ]
+    },
+    "465": {
+      "op": "bytec 7 // \"venue\"",
+      "defined_out": [
+        "\"venue\"",
+        "new_state_value%0#0",
+        "new_state_value%2#0",
+        "tmp%0#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%2#0",
+        "new_state_value%0#0",
+        "new_state_value%2#0",
+        "\"venue\""
+      ]
+    },
+    "467": {
+      "op": "swap",
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%2#0",
+        "new_state_value%0#0",
+        "\"venue\"",
+        "new_state_value%2#0"
+      ]
+    },
+    "468": {
+      "op": "app_global_put",
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%2#0",
+        "new_state_value%0#0"
+      ]
+    },
+    "469": {
+      "op": "bytec 4 // \"ticket_price\"",
+      "defined_out": [
+        "\"ticket_price\"",
+        "new_state_value%0#0",
+        "tmp%0#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%2#0",
+        "new_state_value%0#0",
+        "\"ticket_price\""
+      ]
+    },
+    "471": {
+      "op": "uncover 3",
+      "stack_out": [
+        "tmp%2#0",
+        "new_state_value%0#0",
+        "\"ticket_price\"",
+        "tmp%0#0"
+      ]
+    },
+    "473": {
+      "op": "app_global_put",
+      "stack_out": [
+        "tmp%2#0",
+        "new_state_value%0#0"
+      ]
+    },
+    "474": {
+      "op": "bytec_1 // \"total_supply\"",
+      "defined_out": [
+        "\"total_supply\"",
+        "new_state_value%0#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%2#0",
+        "new_state_value%0#0",
+        "\"total_supply\""
+      ]
+    },
+    "475": {
+      "op": "uncover 2",
+      "stack_out": [
+        "new_state_value%0#0",
+        "\"total_supply\"",
+        "tmp%2#0"
+      ]
+    },
+    "477": {
+      "op": "app_global_put",
+      "stack_out": [
+        "new_state_value%0#0"
+      ]
+    },
+    "478": {
+      "op": "bytec 8 // \"organizer\"",
+      "defined_out": [
+        "\"organizer\"",
+        "new_state_value%0#0"
+      ],
+      "stack_out": [
+        "new_state_value%0#0",
+        "\"organizer\""
+      ]
+    },
+    "480": {
+      "op": "txn Sender",
+      "defined_out": [
+        "\"organizer\"",
+        "new_state_value%0#0",
+        "new_state_value%5#0"
+      ],
+      "stack_out": [
+        "new_state_value%0#0",
+        "\"organizer\"",
+        "new_state_value%5#0"
+      ]
+    },
+    "482": {
+      "op": "app_global_put",
+      "stack_out": [
+        "new_state_value%0#0"
+      ]
+    },
+    "483": {
+      "op": "frame_dig -1",
+      "defined_out": [
+        "new_state_value%0#0",
+        "organizer_type#0 (copy)"
+      ],
+      "stack_out": [
+        "new_state_value%0#0",
+        "organizer_type#0 (copy)"
+      ]
+    },
+    "485": {
+      "op": "extract 2 0",
+      "defined_out": [
+        "new_state_value%0#0",
+        "new_state_value%6#0"
+      ],
+      "stack_out": [
+        "new_state_value%0#0",
+        "new_state_value%6#0"
+      ]
+    },
+    "488": {
+      "op": "bytec 9 // \"organizer_type\"",
+      "defined_out": [
+        "\"organizer_type\"",
+        "new_state_value%0#0",
+        "new_state_value%6#0"
+      ],
+      "stack_out": [
+        "new_state_value%0#0",
+        "new_state_value%6#0",
+        "\"organizer_type\""
+      ]
+    },
+    "490": {
+      "op": "swap",
+      "stack_out": [
+        "new_state_value%0#0",
+        "\"organizer_type\"",
+        "new_state_value%6#0"
+      ]
+    },
+    "491": {
+      "op": "app_global_put",
+      "stack_out": [
+        "new_state_value%0#0"
+      ]
+    },
+    "492": {
+      "op": "bytec_0 // \"tickets_sold\"",
+      "defined_out": [
+        "\"tickets_sold\"",
+        "new_state_value%0#0"
+      ],
+      "stack_out": [
+        "new_state_value%0#0",
+        "\"tickets_sold\""
+      ]
+    },
+    "493": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "\"tickets_sold\"",
+        "0",
+        "new_state_value%0#0"
+      ],
+      "stack_out": [
+        "new_state_value%0#0",
+        "\"tickets_sold\"",
+        "0"
+      ]
+    },
+    "494": {
+      "op": "app_global_put",
+      "stack_out": [
+        "new_state_value%0#0"
+      ]
+    },
+    "495": {
+      "op": "bytec 10 // \"is_initialized\"",
+      "defined_out": [
+        "\"is_initialized\"",
+        "new_state_value%0#0"
+      ],
+      "stack_out": [
+        "new_state_value%0#0",
+        "\"is_initialized\""
+      ]
+    },
+    "497": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "\"is_initialized\"",
+        "1",
+        "new_state_value%0#0"
+      ],
+      "stack_out": [
+        "new_state_value%0#0",
+        "\"is_initialized\"",
+        "1"
+      ]
+    },
+    "498": {
+      "op": "app_global_put",
+      "stack_out": [
+        "new_state_value%0#0"
+      ]
+    },
+    "499": {
+      "op": "itxn_begin"
+    },
+    "500": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "new_state_value%0#0",
+        "0"
+      ]
+    },
+    "501": {
+      "op": "bytec_1 // \"total_supply\"",
+      "stack_out": [
+        "new_state_value%0#0",
+        "0",
+        "\"total_supply\""
+      ]
+    },
+    "502": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0",
+        "new_state_value%0#0"
+      ],
+      "stack_out": [
+        "new_state_value%0#0",
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "503": {
+      "error": "check self.total_supply exists",
+      "op": "assert // check self.total_supply exists",
+      "stack_out": [
+        "new_state_value%0#0",
+        "maybe_value%0#0"
+      ]
+    },
+    "504": {
+      "op": "global CurrentApplicationAddress",
+      "defined_out": [
+        "inner_txn_params%0%%param_ConfigAssetManager_idx_0#0",
+        "maybe_value%0#0",
+        "new_state_value%0#0"
+      ],
+      "stack_out": [
+        "new_state_value%0#0",
+        "maybe_value%0#0",
+        "inner_txn_params%0%%param_ConfigAssetManager_idx_0#0"
+      ]
+    },
+    "506": {
+      "op": "dupn 3",
+      "defined_out": [
+        "inner_txn_params%0%%param_ConfigAssetClawback_idx_0#0",
+        "inner_txn_params%0%%param_ConfigAssetFreeze_idx_0#0",
+        "inner_txn_params%0%%param_ConfigAssetManager_idx_0#0",
+        "inner_txn_params%0%%param_ConfigAssetReserve_idx_0#0",
+        "maybe_value%0#0",
+        "new_state_value%0#0"
+      ],
+      "stack_out": [
+        "new_state_value%0#0",
+        "maybe_value%0#0",
+        "inner_txn_params%0%%param_ConfigAssetManager_idx_0#0",
+        "inner_txn_params%0%%param_ConfigAssetReserve_idx_0#0",
+        "inner_txn_params%0%%param_ConfigAssetFreeze_idx_0#0",
+        "inner_txn_params%0%%param_ConfigAssetClawback_idx_0#0"
+      ]
+    },
+    "508": {
+      "op": "itxn_field ConfigAssetClawback",
+      "stack_out": [
+        "new_state_value%0#0",
+        "maybe_value%0#0",
+        "inner_txn_params%0%%param_ConfigAssetManager_idx_0#0",
+        "inner_txn_params%0%%param_ConfigAssetReserve_idx_0#0",
+        "inner_txn_params%0%%param_ConfigAssetFreeze_idx_0#0"
+      ]
+    },
+    "510": {
+      "op": "itxn_field ConfigAssetFreeze",
+      "stack_out": [
+        "new_state_value%0#0",
+        "maybe_value%0#0",
+        "inner_txn_params%0%%param_ConfigAssetManager_idx_0#0",
+        "inner_txn_params%0%%param_ConfigAssetReserve_idx_0#0"
+      ]
+    },
+    "512": {
+      "op": "itxn_field ConfigAssetReserve",
+      "stack_out": [
+        "new_state_value%0#0",
+        "maybe_value%0#0",
+        "inner_txn_params%0%%param_ConfigAssetManager_idx_0#0"
+      ]
+    },
+    "514": {
+      "op": "itxn_field ConfigAssetManager",
+      "stack_out": [
+        "new_state_value%0#0",
+        "maybe_value%0#0"
+      ]
+    },
+    "516": {
+      "op": "swap",
+      "stack_out": [
+        "maybe_value%0#0",
+        "new_state_value%0#0"
+      ]
+    },
+    "517": {
+      "op": "itxn_field ConfigAssetName",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "519": {
+      "op": "pushbytes 0x544b54",
+      "defined_out": [
+        "0x544b54",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "0x544b54"
+      ]
+    },
+    "524": {
+      "op": "itxn_field ConfigAssetUnitName",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "526": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "maybe_value%0#0",
+        "0"
+      ]
+    },
+    "527": {
+      "op": "itxn_field ConfigAssetDefaultFrozen",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "529": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "maybe_value%0#0",
+        "0"
+      ]
+    },
+    "530": {
+      "op": "itxn_field ConfigAssetDecimals",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "532": {
+      "op": "itxn_field ConfigAssetTotal",
+      "stack_out": []
+    },
+    "534": {
+      "op": "pushint 3 // acfg",
+      "defined_out": [
+        "acfg"
+      ],
+      "stack_out": [
+        "acfg"
+      ]
+    },
+    "536": {
+      "op": "itxn_field TypeEnum",
+      "stack_out": []
+    },
+    "538": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "539": {
+      "op": "itxn_field Fee",
+      "stack_out": []
+    },
+    "541": {
+      "op": "itxn_submit"
+    },
+    "542": {
+      "op": "bytec_2 // \"ticket_asset_id\"",
+      "defined_out": [
+        "\"ticket_asset_id\""
+      ],
+      "stack_out": [
+        "\"ticket_asset_id\""
+      ]
+    },
+    "543": {
+      "op": "itxn CreatedAssetID",
+      "defined_out": [
+        "\"ticket_asset_id\"",
+        "ticket_asset.CreatedAssetID#0"
+      ],
+      "stack_out": [
+        "\"ticket_asset_id\"",
+        "ticket_asset.CreatedAssetID#0"
+      ]
+    },
+    "545": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "546": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "547": {
+      "op": "bytec_2 // \"ticket_asset_id\"",
+      "stack_out": [
+        "0",
+        "\"ticket_asset_id\""
+      ]
+    },
+    "548": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%1#0",
+        "maybe_value%1#0"
+      ],
+      "stack_out": [
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "549": {
+      "error": "check self.ticket_asset_id exists",
+      "op": "assert // check self.ticket_asset_id exists",
+      "stack_out": [
+        "maybe_value%1#0"
+      ]
+    },
+    "550": {
+      "op": "itob",
+      "defined_out": [
+        "val_as_bytes%0#0"
+      ],
+      "stack_out": [
+        "val_as_bytes%0#0"
+      ]
+    },
+    "551": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "552": {
+      "subroutine": "smart_contracts.event_ticketing.contract.EventTicketing.buy_ticket",
+      "params": {
+        "payment#0": "uint64",
+        "ticket_asset#0": "uint64"
+      },
+      "block": "buy_ticket",
+      "stack_in": [],
+      "op": "proto 2 1"
+    },
+    "555": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "0"
+      ]
+    },
+    "556": {
+      "op": "bytec 10 // \"is_initialized\"",
+      "defined_out": [
+        "\"is_initialized\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"is_initialized\""
+      ]
+    },
+    "558": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "559": {
+      "error": "check self.is_initialized exists",
+      "op": "assert // check self.is_initialized exists",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "560": {
+      "error": "Event not initialized",
+      "op": "assert // Event not initialized",
+      "stack_out": []
+    },
+    "561": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "562": {
+      "op": "bytec_2 // \"ticket_asset_id\"",
+      "defined_out": [
+        "\"ticket_asset_id\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"ticket_asset_id\""
+      ]
+    },
+    "563": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%1#0",
+        "maybe_value%1#0"
+      ],
+      "stack_out": [
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "564": {
+      "error": "check self.ticket_asset_id exists",
+      "op": "assert // check self.ticket_asset_id exists",
+      "stack_out": [
+        "maybe_value%1#0"
+      ]
+    },
+    "565": {
+      "op": "frame_dig -1",
+      "defined_out": [
+        "maybe_value%1#0",
+        "ticket_asset#0 (copy)"
+      ],
+      "stack_out": [
+        "maybe_value%1#0",
+        "ticket_asset#0 (copy)"
+      ]
+    },
+    "567": {
+      "op": "==",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "568": {
+      "error": "Invalid ticket asset",
+      "op": "assert // Invalid ticket asset",
+      "stack_out": []
+    },
+    "569": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "570": {
+      "op": "bytec_0 // \"tickets_sold\"",
+      "defined_out": [
+        "\"tickets_sold\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"tickets_sold\""
+      ]
+    },
+    "571": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%2#0",
+        "maybe_value%2#0"
+      ],
+      "stack_out": [
+        "maybe_value%2#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "572": {
+      "error": "check self.tickets_sold exists",
+      "op": "assert // check self.tickets_sold exists",
+      "stack_out": [
+        "maybe_value%2#0"
+      ]
+    },
+    "573": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "maybe_value%2#0",
+        "0"
+      ]
+    },
+    "574": {
+      "op": "bytec_1 // \"total_supply\"",
+      "defined_out": [
+        "\"total_supply\"",
+        "0",
+        "maybe_value%2#0"
+      ],
+      "stack_out": [
+        "maybe_value%2#0",
+        "0",
+        "\"total_supply\""
+      ]
+    },
+    "575": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%3#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "576": {
+      "error": "check self.total_supply exists",
+      "op": "assert // check self.total_supply exists",
+      "stack_out": [
+        "maybe_value%2#0",
+        "maybe_value%3#0"
+      ]
+    },
+    "577": {
+      "op": "<",
+      "defined_out": [
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "tmp%1#0"
+      ]
+    },
+    "578": {
+      "error": "All tickets sold out",
+      "op": "assert // All tickets sold out",
+      "stack_out": []
+    },
+    "579": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "580": {
+      "op": "bytec 4 // \"ticket_price\"",
+      "defined_out": [
+        "\"ticket_price\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"ticket_price\""
+      ]
+    },
+    "582": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%4#0",
+        "maybe_value%4#0"
+      ],
+      "stack_out": [
+        "maybe_value%4#0",
+        "maybe_exists%4#0"
+      ]
+    },
+    "583": {
+      "error": "check self.ticket_price exists",
+      "op": "assert // check self.ticket_price exists",
+      "stack_out": [
+        "maybe_value%4#0"
+      ]
+    },
+    "584": {
+      "op": "intc_2 // 1000",
+      "defined_out": [
+        "1000",
+        "maybe_value%4#0"
+      ],
+      "stack_out": [
+        "maybe_value%4#0",
+        "1000"
+      ]
+    },
+    "585": {
+      "op": "+",
+      "defined_out": [
+        "required_payment#0"
+      ],
+      "stack_out": [
+        "required_payment#0"
+      ]
+    },
+    "586": {
+      "op": "frame_dig -2",
+      "defined_out": [
+        "payment#0 (copy)",
+        "required_payment#0"
+      ],
+      "stack_out": [
+        "required_payment#0",
+        "payment#0 (copy)"
+      ]
+    },
+    "588": {
+      "op": "gtxns Amount",
+      "defined_out": [
+        "required_payment#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "required_payment#0",
+        "tmp%2#0"
+      ]
+    },
+    "590": {
+      "op": "dup",
+      "defined_out": [
+        "required_payment#0",
+        "tmp%2#0",
+        "tmp%2#0 (copy)"
+      ],
+      "stack_out": [
+        "required_payment#0",
+        "tmp%2#0",
+        "tmp%2#0 (copy)"
+      ]
+    },
+    "591": {
+      "op": "uncover 2",
+      "stack_out": [
+        "tmp%2#0",
+        "tmp%2#0 (copy)",
+        "required_payment#0"
+      ]
+    },
+    "593": {
+      "op": ">=",
+      "defined_out": [
+        "tmp%2#0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%2#0",
+        "tmp%3#0"
+      ]
+    },
+    "594": {
+      "error": "Insufficient payment",
+      "op": "assert // Insufficient payment",
+      "stack_out": [
+        "tmp%2#0"
+      ]
+    },
+    "595": {
+      "op": "frame_dig -2",
+      "stack_out": [
+        "tmp%2#0",
+        "payment#0 (copy)"
+      ]
+    },
+    "597": {
+      "op": "gtxns Receiver",
+      "defined_out": [
+        "tmp%2#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tmp%2#0",
+        "tmp%4#0"
+      ]
+    },
+    "599": {
+      "op": "global CurrentApplicationAddress",
+      "defined_out": [
+        "tmp%2#0",
+        "tmp%4#0",
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "tmp%2#0",
+        "tmp%4#0",
+        "tmp%5#0"
+      ]
+    },
+    "601": {
+      "op": "==",
+      "defined_out": [
+        "tmp%2#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "tmp%2#0",
+        "tmp%6#0"
+      ]
+    },
+    "602": {
+      "error": "Invalid payment receiver",
+      "op": "assert // Invalid payment receiver",
+      "stack_out": [
+        "tmp%2#0"
+      ]
+    },
+    "603": {
+      "op": "itxn_begin"
+    },
+    "604": {
+      "op": "txn Sender",
+      "defined_out": [
+        "inner_txn_params%0%%param_AssetReceiver_idx_0#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%2#0",
+        "inner_txn_params%0%%param_AssetReceiver_idx_0#0"
+      ]
+    },
+    "606": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1",
+        "inner_txn_params%0%%param_AssetReceiver_idx_0#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%2#0",
+        "inner_txn_params%0%%param_AssetReceiver_idx_0#0",
+        "1"
+      ]
+    },
+    "607": {
+      "op": "itxn_field AssetAmount",
+      "stack_out": [
+        "tmp%2#0",
+        "inner_txn_params%0%%param_AssetReceiver_idx_0#0"
+      ]
+    },
+    "609": {
+      "op": "itxn_field AssetReceiver",
+      "stack_out": [
+        "tmp%2#0"
+      ]
+    },
+    "611": {
+      "op": "frame_dig -1",
+      "stack_out": [
+        "tmp%2#0",
+        "ticket_asset#0 (copy)"
+      ]
+    },
+    "613": {
+      "op": "itxn_field XferAsset",
+      "stack_out": [
+        "tmp%2#0"
+      ]
+    },
+    "615": {
+      "op": "intc_3 // axfer",
+      "defined_out": [
+        "axfer",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%2#0",
+        "axfer"
+      ]
+    },
+    "616": {
+      "op": "itxn_field TypeEnum",
+      "stack_out": [
+        "tmp%2#0"
+      ]
+    },
+    "618": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "tmp%2#0",
+        "0"
+      ]
+    },
+    "619": {
+      "op": "itxn_field Fee",
+      "stack_out": [
+        "tmp%2#0"
+      ]
+    },
+    "621": {
+      "op": "itxn_submit"
+    },
+    "622": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "tmp%2#0",
+        "0"
+      ]
+    },
+    "623": {
+      "op": "bytec_0 // \"tickets_sold\"",
+      "stack_out": [
+        "tmp%2#0",
+        "0",
+        "\"tickets_sold\""
+      ]
+    },
+    "624": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%5#0",
+        "maybe_value%5#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%2#0",
+        "maybe_value%5#0",
+        "maybe_exists%5#0"
+      ]
+    },
+    "625": {
+      "error": "check self.tickets_sold exists",
+      "op": "assert // check self.tickets_sold exists",
+      "stack_out": [
+        "tmp%2#0",
+        "maybe_value%5#0"
+      ]
+    },
+    "626": {
+      "op": "intc_1 // 1",
+      "stack_out": [
+        "tmp%2#0",
+        "maybe_value%5#0",
+        "1"
+      ]
+    },
+    "627": {
+      "op": "+",
+      "defined_out": [
+        "new_state_value%0#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%2#0",
+        "new_state_value%0#0"
+      ]
+    },
+    "628": {
+      "op": "bytec_0 // \"tickets_sold\"",
+      "stack_out": [
+        "tmp%2#0",
+        "new_state_value%0#0",
+        "\"tickets_sold\""
+      ]
+    },
+    "629": {
+      "op": "swap",
+      "stack_out": [
+        "tmp%2#0",
+        "\"tickets_sold\"",
+        "new_state_value%0#0"
+      ]
+    },
+    "630": {
+      "op": "app_global_put",
+      "stack_out": [
+        "tmp%2#0"
+      ]
+    },
+    "631": {
+      "op": "intc_2 // 1000",
+      "stack_out": [
+        "tmp%2#0",
+        "1000"
+      ]
+    },
+    "632": {
+      "op": "-",
+      "defined_out": [
+        "payout_amount#0"
+      ],
+      "stack_out": [
+        "payout_amount#0"
+      ]
+    },
+    "633": {
+      "op": "itxn_begin"
+    },
+    "634": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "payout_amount#0",
+        "0"
+      ]
+    },
+    "635": {
+      "op": "bytec 8 // \"organizer\"",
+      "defined_out": [
+        "\"organizer\"",
+        "0",
+        "payout_amount#0"
+      ],
+      "stack_out": [
+        "payout_amount#0",
+        "0",
+        "\"organizer\""
+      ]
+    },
+    "637": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%6#0",
+        "maybe_value%6#0",
+        "payout_amount#0"
+      ],
+      "stack_out": [
+        "payout_amount#0",
+        "maybe_value%6#0",
+        "maybe_exists%6#0"
+      ]
+    },
+    "638": {
+      "error": "check self.organizer exists",
+      "op": "assert // check self.organizer exists",
+      "stack_out": [
+        "payout_amount#0",
+        "maybe_value%6#0"
+      ]
+    },
+    "639": {
+      "op": "itxn_field Receiver"
+    },
+    "641": {
+      "op": "itxn_field Amount",
+      "stack_out": []
+    },
+    "643": {
+      "op": "intc_1 // pay",
+      "defined_out": [
+        "pay"
+      ],
+      "stack_out": [
+        "pay"
+      ]
+    },
+    "644": {
+      "op": "itxn_field TypeEnum",
+      "stack_out": []
+    },
+    "646": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "647": {
+      "op": "itxn_field Fee",
+      "stack_out": []
+    },
+    "649": {
+      "op": "itxn_submit"
+    },
+    "650": {
+      "op": "pushbytes 0x001d5469636b657420707572636861736564207375636365737366756c6c79",
+      "defined_out": [
+        "0x001d5469636b657420707572636861736564207375636365737366756c6c79"
+      ],
+      "stack_out": [
+        "0x001d5469636b657420707572636861736564207375636365737366756c6c79"
+      ]
+    },
+    "683": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "684": {
+      "subroutine": "smart_contracts.event_ticketing.contract.EventTicketing.get_event_info",
+      "params": {},
+      "block": "get_event_info",
+      "stack_in": [],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "0"
+      ]
+    },
+    "685": {
+      "op": "bytec 5 // \"event_name\"",
+      "defined_out": [
+        "\"event_name\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"event_name\""
+      ]
+    },
+    "687": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "688": {
+      "error": "check self.event_name exists",
+      "op": "assert // check self.event_name exists",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "689": {
+      "op": "dup",
+      "defined_out": [
+        "maybe_value%0#0",
+        "maybe_value%0#0 (copy)"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_value%0#0 (copy)"
+      ]
+    },
+    "690": {
+      "op": "len",
+      "defined_out": [
+        "length%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "length%0#0"
+      ]
+    },
+    "691": {
+      "op": "itob",
+      "defined_out": [
+        "as_bytes%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "as_bytes%0#0"
+      ]
+    },
+    "692": {
+      "op": "extract 6 2",
+      "defined_out": [
+        "length_uint16%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "length_uint16%0#0"
+      ]
+    },
+    "695": {
+      "op": "swap",
+      "stack_out": [
+        "length_uint16%0#0",
+        "maybe_value%0#0"
+      ]
+    },
+    "696": {
+      "op": "concat",
+      "defined_out": [
+        "encoded_value%0#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0"
+      ]
+    },
+    "697": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "encoded_value%0#0",
+        "0"
+      ]
+    },
+    "698": {
+      "op": "bytec 6 // \"event_date\"",
+      "defined_out": [
+        "\"event_date\"",
+        "0",
+        "encoded_value%0#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "0",
+        "\"event_date\""
+      ]
+    },
+    "700": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "encoded_value%0#0",
+        "maybe_exists%1#0",
+        "maybe_value%1#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "701": {
+      "error": "check self.event_date exists",
+      "op": "assert // check self.event_date exists",
+      "stack_out": [
+        "encoded_value%0#0",
+        "maybe_value%1#0"
+      ]
+    },
+    "702": {
+      "op": "dup",
+      "defined_out": [
+        "encoded_value%0#0",
+        "maybe_value%1#0",
+        "maybe_value%1#0 (copy)"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "maybe_value%1#0",
+        "maybe_value%1#0 (copy)"
+      ]
+    },
+    "703": {
+      "op": "len",
+      "defined_out": [
+        "encoded_value%0#0",
+        "length%1#0",
+        "maybe_value%1#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "maybe_value%1#0",
+        "length%1#0"
+      ]
+    },
+    "704": {
+      "op": "itob",
+      "defined_out": [
+        "as_bytes%1#0",
+        "encoded_value%0#0",
+        "maybe_value%1#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "maybe_value%1#0",
+        "as_bytes%1#0"
+      ]
+    },
+    "705": {
+      "op": "extract 6 2",
+      "defined_out": [
+        "encoded_value%0#0",
+        "length_uint16%1#0",
+        "maybe_value%1#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "maybe_value%1#0",
+        "length_uint16%1#0"
+      ]
+    },
+    "708": {
+      "op": "swap",
+      "stack_out": [
+        "encoded_value%0#0",
+        "length_uint16%1#0",
+        "maybe_value%1#0"
+      ]
+    },
+    "709": {
+      "op": "concat",
+      "defined_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0"
+      ]
+    },
+    "710": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "0"
+      ]
+    },
+    "711": {
+      "op": "bytec 7 // \"venue\"",
+      "defined_out": [
+        "\"venue\"",
+        "0",
+        "encoded_value%0#0",
+        "encoded_value%1#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "0",
+        "\"venue\""
+      ]
+    },
+    "713": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "maybe_exists%2#0",
+        "maybe_value%2#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "maybe_value%2#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "714": {
+      "error": "check self.venue exists",
+      "op": "assert // check self.venue exists",
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "maybe_value%2#0"
+      ]
+    },
+    "715": {
+      "op": "dup",
+      "defined_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%2#0 (copy)"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%2#0 (copy)"
+      ]
+    },
+    "716": {
+      "op": "len",
+      "defined_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "length%2#0",
+        "maybe_value%2#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "maybe_value%2#0",
+        "length%2#0"
+      ]
+    },
+    "717": {
+      "op": "itob",
+      "defined_out": [
+        "as_bytes%2#0",
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "maybe_value%2#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "maybe_value%2#0",
+        "as_bytes%2#0"
+      ]
+    },
+    "718": {
+      "op": "extract 6 2",
+      "defined_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "length_uint16%2#0",
+        "maybe_value%2#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "maybe_value%2#0",
+        "length_uint16%2#0"
+      ]
+    },
+    "721": {
+      "op": "swap",
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "length_uint16%2#0",
+        "maybe_value%2#0"
+      ]
+    },
+    "722": {
+      "op": "concat",
+      "defined_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0"
+      ]
+    },
+    "723": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "0"
+      ]
+    },
+    "724": {
+      "op": "bytec 4 // \"ticket_price\"",
+      "defined_out": [
+        "\"ticket_price\"",
+        "0",
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "0",
+        "\"ticket_price\""
+      ]
+    },
+    "726": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "maybe_exists%3#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "maybe_value%3#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "727": {
+      "error": "check self.ticket_price exists",
+      "op": "assert // check self.ticket_price exists",
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "maybe_value%3#0"
+      ]
+    },
+    "728": {
+      "op": "itob",
+      "defined_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0"
+      ]
+    },
+    "729": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "0"
+      ]
+    },
+    "730": {
+      "op": "bytec_1 // \"total_supply\"",
+      "defined_out": [
+        "\"total_supply\"",
+        "0",
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "0",
+        "\"total_supply\""
+      ]
+    },
+    "731": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "maybe_exists%4#0",
+        "maybe_value%4#0",
+        "val_as_bytes%0#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "maybe_value%4#0",
+        "maybe_exists%4#0"
+      ]
+    },
+    "732": {
+      "error": "check self.total_supply exists",
+      "op": "assert // check self.total_supply exists",
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "maybe_value%4#0"
+      ]
+    },
+    "733": {
+      "op": "itob",
+      "defined_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0"
+      ]
+    },
+    "734": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "0"
+      ]
+    },
+    "735": {
+      "op": "bytec_0 // \"tickets_sold\"",
+      "defined_out": [
+        "\"tickets_sold\"",
+        "0",
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "0",
+        "\"tickets_sold\""
+      ]
+    },
+    "736": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "maybe_exists%5#0",
+        "maybe_value%5#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "maybe_value%5#0",
+        "maybe_exists%5#0"
+      ]
+    },
+    "737": {
+      "error": "check self.tickets_sold exists",
+      "op": "assert // check self.tickets_sold exists",
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "maybe_value%5#0"
+      ]
+    },
+    "738": {
+      "op": "itob",
+      "defined_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0"
+      ]
+    },
+    "739": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0",
+        "0"
+      ]
+    },
+    "740": {
+      "op": "bytec_2 // \"ticket_asset_id\"",
+      "defined_out": [
+        "\"ticket_asset_id\"",
+        "0",
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0",
+        "0",
+        "\"ticket_asset_id\""
+      ]
+    },
+    "741": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "maybe_exists%6#0",
+        "maybe_value%6#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0",
+        "maybe_value%6#0",
+        "maybe_exists%6#0"
+      ]
+    },
+    "742": {
+      "error": "check self.ticket_asset_id exists",
+      "op": "assert // check self.ticket_asset_id exists",
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0",
+        "maybe_value%6#0"
+      ]
+    },
+    "743": {
+      "op": "itob",
+      "defined_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0",
+        "val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0",
+        "val_as_bytes%3#0"
+      ]
+    },
+    "744": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0",
+        "val_as_bytes%3#0",
+        "0"
+      ]
+    },
+    "745": {
+      "op": "bytec 9 // \"organizer_type\"",
+      "defined_out": [
+        "\"organizer_type\"",
+        "0",
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0",
+        "val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0",
+        "val_as_bytes%3#0",
+        "0",
+        "\"organizer_type\""
+      ]
+    },
+    "747": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "maybe_exists%7#0",
+        "maybe_value%7#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0",
+        "val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0",
+        "val_as_bytes%3#0",
+        "maybe_value%7#0",
+        "maybe_exists%7#0"
+      ]
+    },
+    "748": {
+      "error": "check self.organizer_type exists",
+      "op": "assert // check self.organizer_type exists",
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0",
+        "val_as_bytes%3#0",
+        "maybe_value%7#0"
+      ]
+    },
+    "749": {
+      "op": "dup",
+      "defined_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "maybe_value%7#0",
+        "maybe_value%7#0 (copy)",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0",
+        "val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0",
+        "val_as_bytes%3#0",
+        "maybe_value%7#0",
+        "maybe_value%7#0 (copy)"
+      ]
+    },
+    "750": {
+      "op": "len",
+      "defined_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "length%3#0",
+        "maybe_value%7#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0",
+        "val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0",
+        "val_as_bytes%3#0",
+        "maybe_value%7#0",
+        "length%3#0"
+      ]
+    },
+    "751": {
+      "op": "itob",
+      "defined_out": [
+        "as_bytes%3#0",
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "maybe_value%7#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0",
+        "val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0",
+        "val_as_bytes%3#0",
+        "maybe_value%7#0",
+        "as_bytes%3#0"
+      ]
+    },
+    "752": {
+      "op": "extract 6 2",
+      "defined_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "length_uint16%3#0",
+        "maybe_value%7#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0",
+        "val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0",
+        "val_as_bytes%3#0",
+        "maybe_value%7#0",
+        "length_uint16%3#0"
+      ]
+    },
+    "755": {
+      "op": "swap",
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0",
+        "val_as_bytes%3#0",
+        "length_uint16%3#0",
+        "maybe_value%7#0"
+      ]
+    },
+    "756": {
+      "op": "concat",
+      "defined_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "encoded_value%3#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0",
+        "val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "encoded_value%0#0",
+        "encoded_value%1#0",
+        "encoded_value%2#0",
+        "val_as_bytes%0#0",
+        "val_as_bytes%1#0",
+        "val_as_bytes%2#0",
+        "val_as_bytes%3#0",
+        "encoded_value%3#0"
+      ]
+    },
+    "757": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "758": {
+      "subroutine": "smart_contracts.event_ticketing.contract.EventTicketing.get_tickets_remaining",
+      "params": {},
+      "block": "get_tickets_remaining",
+      "stack_in": [],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "0"
+      ]
+    },
+    "759": {
+      "op": "bytec_1 // \"total_supply\"",
+      "defined_out": [
+        "\"total_supply\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"total_supply\""
+      ]
+    },
+    "760": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "761": {
+      "error": "check self.total_supply exists",
+      "op": "assert // check self.total_supply exists",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "762": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "maybe_value%0#0",
+        "0"
+      ]
+    },
+    "763": {
+      "op": "bytec_0 // \"tickets_sold\"",
+      "defined_out": [
+        "\"tickets_sold\"",
+        "0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "0",
+        "\"tickets_sold\""
+      ]
+    },
+    "764": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%1#0",
+        "maybe_value%0#0",
+        "maybe_value%1#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "765": {
+      "error": "check self.tickets_sold exists",
+      "op": "assert // check self.tickets_sold exists",
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_value%1#0"
+      ]
+    },
+    "766": {
+      "op": "-",
+      "defined_out": [
+        "to_encode%0#0"
+      ],
+      "stack_out": [
+        "to_encode%0#0"
+      ]
+    },
+    "767": {
+      "op": "itob",
+      "defined_out": [
+        "val_as_bytes%0#0"
+      ],
+      "stack_out": [
+        "val_as_bytes%0#0"
+      ]
+    },
+    "768": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "769": {
+      "subroutine": "smart_contracts.event_ticketing.contract.EventTicketing.opt_in_to_asset",
+      "params": {
+        "ticket_asset#0": "uint64"
+      },
+      "block": "opt_in_to_asset",
+      "stack_in": [],
+      "op": "proto 1 1"
+    },
+    "772": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "0"
+      ]
+    },
+    "773": {
+      "op": "bytec_2 // \"ticket_asset_id\"",
+      "defined_out": [
+        "\"ticket_asset_id\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"ticket_asset_id\""
+      ]
+    },
+    "774": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "775": {
+      "error": "check self.ticket_asset_id exists",
+      "op": "assert // check self.ticket_asset_id exists",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "776": {
+      "op": "frame_dig -1",
+      "defined_out": [
+        "maybe_value%0#0",
+        "ticket_asset#0 (copy)"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "ticket_asset#0 (copy)"
+      ]
+    },
+    "778": {
+      "op": "==",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "779": {
+      "error": "Invalid ticket asset",
+      "op": "assert // Invalid ticket asset",
+      "stack_out": []
+    },
+    "780": {
+      "op": "itxn_begin"
+    },
+    "781": {
+      "op": "global CurrentApplicationAddress",
+      "defined_out": [
+        "inner_txn_params%0%%param_AssetReceiver_idx_0#0"
+      ],
+      "stack_out": [
+        "inner_txn_params%0%%param_AssetReceiver_idx_0#0"
+      ]
+    },
+    "783": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "inner_txn_params%0%%param_AssetReceiver_idx_0#0",
+        "0"
+      ]
+    },
+    "784": {
+      "op": "itxn_field AssetAmount",
+      "stack_out": [
+        "inner_txn_params%0%%param_AssetReceiver_idx_0#0"
+      ]
+    },
+    "786": {
+      "op": "itxn_field AssetReceiver",
+      "stack_out": []
+    },
+    "788": {
+      "op": "frame_dig -1",
+      "stack_out": [
+        "ticket_asset#0 (copy)"
+      ]
+    },
+    "790": {
+      "op": "itxn_field XferAsset",
+      "stack_out": []
+    },
+    "792": {
+      "op": "intc_3 // axfer",
+      "defined_out": [
+        "axfer"
+      ],
+      "stack_out": [
+        "axfer"
+      ]
+    },
+    "793": {
+      "op": "itxn_field TypeEnum",
+      "stack_out": []
+    },
+    "795": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "796": {
+      "op": "itxn_field Fee",
+      "stack_out": []
+    },
+    "798": {
+      "op": "itxn_submit"
+    },
+    "799": {
+      "op": "pushbytes 0x001a436f6e7472616374206f7074656420696e20746f206173736574",
+      "defined_out": [
+        "0x001a436f6e7472616374206f7074656420696e20746f206173736574"
+      ],
+      "stack_out": [
+        "0x001a436f6e7472616374206f7074656420696e20746f206173736574"
+      ]
+    },
+    "829": {
+      "retsub": true,
+      "op": "retsub"
+    }
+  }
+}

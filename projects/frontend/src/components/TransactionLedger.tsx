@@ -168,7 +168,7 @@ const TransactionLedger: React.FC<TransactionLedgerProps> = ({ onClose }) => {
                         txn.type === 'ticket_purchase'
                           ? 'bg-red-100 text-red-700'
                           : 'bg-gray-100 text-gray-700'
-                      }`}>>
+                      }`}>
                         {txn.type === 'ticket_purchase' ? 'Purchase' : 'Event Created'}
                       </div>
                     </div>
